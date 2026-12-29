@@ -7795,38 +7795,12 @@ a.anchor-link {
 </style>
 <!-- End of mermaid configuration --></head>
 <body class="jp-Notebook" data-jp-theme-light="true" data-jp-theme-name="JupyterLab Light">
-<main><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=beb92a14-27f9-4886-8358-e9c7f8cf4cb3">
+<main><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=e83bcfed-8e96-4e07-89f0-cc0434f83ad9">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea">
 <div class="jp-InputPrompt jp-InputArea-prompt">In [1]:</div>
-<div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
-<div class="cm-editor cm-s-jupyter">
-<div class="highlight hl-ipython3"><pre><span></span><span class="mi">1</span><span class="o">+</span><span class="mi">1</span>
-</pre></div>
-</div>
-</div>
-</div>
-</div>
-<div class="jp-Cell-outputWrapper">
-<div class="jp-Collapser jp-OutputCollapser jp-Cell-outputCollapser">
-</div>
-<div class="jp-OutputArea jp-Cell-outputArea">
-<div class="jp-OutputArea-child jp-OutputArea-executeResult">
-<div class="jp-OutputPrompt jp-OutputArea-prompt">Out[1]:</div>
-<div class="jp-RenderedText jp-OutputArea-output jp-OutputArea-executeResult" data-mime-type="text/plain" tabindex="0">
-<pre>2</pre>
-</div>
-</div>
-</div>
-</div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=e83bcfed-8e96-4e07-89f0-cc0434f83ad9">
-<div class="jp-Cell-inputWrapper" tabindex="0">
-<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
-</div>
-<div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In [2]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
 <div class="cm-editor cm-s-jupyter">
 <div class="highlight hl-ipython3"><pre><span></span><span class="kn">import</span><span class="w"> </span><span class="nn">kagglehub</span>
@@ -7846,17 +7820,9 @@ a.anchor-link {
 <div class="jp-OutputArea jp-Cell-outputArea">
 <div class="jp-OutputArea-child">
 <div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
-<div class="jp-RenderedText jp-OutputArea-output" data-mime-type="application/vnd.jupyter.stderr" tabindex="0">
-<pre>
-<span class="ansi-red-fg">---------------------------------------------------------------------------</span>
-<span class="ansi-red-fg">ModuleNotFoundError</span>                       Traceback (most recent call last)
-<span class="ansi-cyan-fg">Cell</span><span class="ansi-cyan-fg"> </span><span class="ansi-green-fg">In[2]</span><span class="ansi-green-fg">, line 1</span>
-<span class="ansi-green-fg">----&gt; </span><span class="ansi-green-fg">1</span> <span class="ansi-bold" style="color: rgb(0,135,0)">import</span> kagglehub
-<span class="ansi-green-fg">      2</span> 
-<span class="ansi-green-fg">      3</span> <span style="color: rgb(95,135,135)"># Download latest version</span>
-<span class="ansi-green-fg">      4</span> path = kagglehub.dataset_download(<span class="ansi-yellow-fg">"msambare/fer2013"</span>)
-
-<span class="ansi-red-fg">ModuleNotFoundError</span>: No module named 'kagglehub'</pre>
+<div class="jp-RenderedText jp-OutputArea-output" data-mime-type="text/plain" tabindex="0">
+<pre>Path to dataset files: C:\Users\lolin\.cache\kagglehub\datasets\msambare\fer2013\versions\1
+</pre>
 </div>
 </div>
 </div>
@@ -7975,7 +7941,1164 @@ Successfully installed kagglehub-1.0.3 kagglesdk-0.1.38 protobuf-7.36.2 tqdm-4.7
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell jp-mod-noOutputs" id="cell-id=e09b89ad-6fd9-4297-99dd-41843a11400a">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell jp-mod-noOutputs" id="cell-id=3d506187-f9ef-4fa6-8ece-706db5a1ff58">
+<div class="jp-Cell-inputWrapper" tabindex="0">
+<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
+</div>
+<div class="jp-InputArea jp-Cell-inputArea">
+<div class="jp-InputPrompt jp-InputArea-prompt">In [1]:</div>
+<div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
+<div class="cm-editor cm-s-jupyter">
+<div class="highlight hl-ipython3"><pre><span></span><span class="kn">import</span><span class="w"> </span><span class="nn">kagglehub</span>
+<span class="kn">import</span><span class="w"> </span><span class="nn">os</span>
+
+<span class="n">path</span> <span class="o">=</span> <span class="n">kagglehub</span><span class="o">.</span><span class="n">dataset_download</span><span class="p">(</span><span class="s2">"msambare/fer2013"</span><span class="p">)</span>
+<span class="n">train_dir</span> <span class="o">=</span> <span class="n">os</span><span class="o">.</span><span class="n">path</span><span class="o">.</span><span class="n">join</span><span class="p">(</span><span class="n">path</span><span class="p">,</span> <span class="s1">'train'</span><span class="p">)</span>
+<span class="n">test_dir</span> <span class="o">=</span> <span class="n">os</span><span class="o">.</span><span class="n">path</span><span class="o">.</span><span class="n">join</span><span class="p">(</span><span class="n">path</span><span class="p">,</span> <span class="s1">'test'</span><span class="p">)</span>
+</pre></div>
+</div>
+</div>
+</div>
+</div>
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=e68417ba-91e0-4f85-9622-2bd28198dc83">
+<div class="jp-Cell-inputWrapper" tabindex="0">
+<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
+</div>
+<div class="jp-InputArea jp-Cell-inputArea">
+<div class="jp-InputPrompt jp-InputArea-prompt">In [2]:</div>
+<div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
+<div class="cm-editor cm-s-jupyter">
+<div class="highlight hl-ipython3"><pre><span></span><span class="kn">import</span><span class="w"> </span><span class="nn">tensorflow</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">tf</span>
+
+<span class="n">img_size</span> <span class="o">=</span> <span class="p">(</span><span class="mi">48</span><span class="p">,</span> <span class="mi">48</span><span class="p">)</span>
+<span class="n">batch_size</span> <span class="o">=</span> <span class="mi">64</span>
+
+<span class="n">train_ds</span> <span class="o">=</span> <span class="n">tf</span><span class="o">.</span><span class="n">keras</span><span class="o">.</span><span class="n">utils</span><span class="o">.</span><span class="n">image_dataset_from_directory</span><span class="p">(</span>
+    <span class="n">train_dir</span><span class="p">,</span>
+    <span class="n">color_mode</span><span class="o">=</span><span class="s1">'grayscale'</span><span class="p">,</span>
+    <span class="n">image_size</span><span class="o">=</span><span class="n">img_size</span><span class="p">,</span>
+    <span class="n">batch_size</span><span class="o">=</span><span class="n">batch_size</span><span class="p">,</span>
+    <span class="n">validation_split</span><span class="o">=</span><span class="mf">0.2</span><span class="p">,</span>
+    <span class="n">subset</span><span class="o">=</span><span class="s1">'training'</span><span class="p">,</span>
+    <span class="n">seed</span><span class="o">=</span><span class="mi">42</span>
+<span class="p">)</span>
+
+<span class="n">val_ds</span> <span class="o">=</span> <span class="n">tf</span><span class="o">.</span><span class="n">keras</span><span class="o">.</span><span class="n">utils</span><span class="o">.</span><span class="n">image_dataset_from_directory</span><span class="p">(</span>
+    <span class="n">train_dir</span><span class="p">,</span>
+    <span class="n">color_mode</span><span class="o">=</span><span class="s1">'grayscale'</span><span class="p">,</span>
+    <span class="n">image_size</span><span class="o">=</span><span class="n">img_size</span><span class="p">,</span>
+    <span class="n">batch_size</span><span class="o">=</span><span class="n">batch_size</span><span class="p">,</span>
+    <span class="n">validation_split</span><span class="o">=</span><span class="mf">0.2</span><span class="p">,</span>
+    <span class="n">subset</span><span class="o">=</span><span class="s1">'validation'</span><span class="p">,</span>
+    <span class="n">seed</span><span class="o">=</span><span class="mi">42</span>
+<span class="p">)</span>
+
+<span class="n">test_ds</span> <span class="o">=</span> <span class="n">tf</span><span class="o">.</span><span class="n">keras</span><span class="o">.</span><span class="n">utils</span><span class="o">.</span><span class="n">image_dataset_from_directory</span><span class="p">(</span>
+    <span class="n">test_dir</span><span class="p">,</span>
+    <span class="n">color_mode</span><span class="o">=</span><span class="s1">'grayscale'</span><span class="p">,</span>
+    <span class="n">image_size</span><span class="o">=</span><span class="n">img_size</span><span class="p">,</span>
+    <span class="n">batch_size</span><span class="o">=</span><span class="n">batch_size</span><span class="p">,</span>
+    <span class="n">shuffle</span><span class="o">=</span><span class="kc">False</span>
+<span class="p">)</span>
+
+<span class="n">class_names</span> <span class="o">=</span> <span class="n">train_ds</span><span class="o">.</span><span class="n">class_names</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"Class names:"</span><span class="p">,</span> <span class="n">class_names</span><span class="p">)</span>
+</pre></div>
+</div>
+</div>
+</div>
+</div>
+<div class="jp-Cell-outputWrapper">
+<div class="jp-Collapser jp-OutputCollapser jp-Cell-outputCollapser">
+</div>
+<div class="jp-OutputArea jp-Cell-outputArea">
+<div class="jp-OutputArea-child">
+<div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
+<div class="jp-RenderedText jp-OutputArea-output" data-mime-type="text/plain" tabindex="0">
+<pre>Found 28709 files belonging to 7 classes.
+Using 22968 files for training.
+Found 28709 files belonging to 7 classes.
+Using 5741 files for validation.
+Found 7178 files belonging to 7 classes.
+Class names: ['angry', 'disgust', 'fear', 'happy', 'neutral', 'sad', 'surprise']
+</pre>
+</div>
+</div>
+</div>
+</div>
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=a326be34-b0c0-4449-a564-db5f63af83e4">
+<div class="jp-Cell-inputWrapper" tabindex="0">
+<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
+</div>
+<div class="jp-InputArea jp-Cell-inputArea">
+<div class="jp-InputPrompt jp-InputArea-prompt">In [3]:</div>
+<div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
+<div class="cm-editor cm-s-jupyter">
+<div class="highlight hl-ipython3"><pre><span></span><span class="kn">from</span><span class="w"> </span><span class="nn">tensorflow.keras</span><span class="w"> </span><span class="kn">import</span> <span class="n">layers</span><span class="p">,</span> <span class="n">models</span>
+
+<span class="n">model</span> <span class="o">=</span> <span class="n">models</span><span class="o">.</span><span class="n">Sequential</span><span class="p">([</span>
+    <span class="n">layers</span><span class="o">.</span><span class="n">Input</span><span class="p">(</span><span class="n">shape</span><span class="o">=</span><span class="p">(</span><span class="mi">48</span><span class="p">,</span> <span class="mi">48</span><span class="p">,</span> <span class="mi">1</span><span class="p">)),</span>
+    <span class="n">layers</span><span class="o">.</span><span class="n">Rescaling</span><span class="p">(</span><span class="mf">1.</span><span class="o">/</span><span class="mi">255</span><span class="p">),</span> <span class="c1"># ปรับค่าพิกเซลให้อยู่ในช่วง 0-1</span>
+    
+    <span class="n">layers</span><span class="o">.</span><span class="n">Conv2D</span><span class="p">(</span><span class="mi">32</span><span class="p">,</span> <span class="p">(</span><span class="mi">3</span><span class="p">,</span> <span class="mi">3</span><span class="p">),</span> <span class="n">activation</span><span class="o">=</span><span class="s1">'relu'</span><span class="p">,</span> <span class="n">padding</span><span class="o">=</span><span class="s1">'same'</span><span class="p">),</span>
+    <span class="n">layers</span><span class="o">.</span><span class="n">MaxPooling2D</span><span class="p">((</span><span class="mi">2</span><span class="p">,</span> <span class="mi">2</span><span class="p">)),</span>
+    
+    <span class="n">layers</span><span class="o">.</span><span class="n">Conv2D</span><span class="p">(</span><span class="mi">64</span><span class="p">,</span> <span class="p">(</span><span class="mi">3</span><span class="p">,</span> <span class="mi">3</span><span class="p">),</span> <span class="n">activation</span><span class="o">=</span><span class="s1">'relu'</span><span class="p">,</span> <span class="n">padding</span><span class="o">=</span><span class="s1">'same'</span><span class="p">),</span>
+    <span class="n">layers</span><span class="o">.</span><span class="n">MaxPooling2D</span><span class="p">((</span><span class="mi">2</span><span class="p">,</span> <span class="mi">2</span><span class="p">)),</span>
+    
+    <span class="n">layers</span><span class="o">.</span><span class="n">Conv2D</span><span class="p">(</span><span class="mi">128</span><span class="p">,</span> <span class="p">(</span><span class="mi">3</span><span class="p">,</span> <span class="mi">3</span><span class="p">),</span> <span class="n">activation</span><span class="o">=</span><span class="s1">'relu'</span><span class="p">,</span> <span class="n">padding</span><span class="o">=</span><span class="s1">'same'</span><span class="p">),</span>
+    <span class="n">layers</span><span class="o">.</span><span class="n">MaxPooling2D</span><span class="p">((</span><span class="mi">2</span><span class="p">,</span> <span class="mi">2</span><span class="p">)),</span>
+    
+    <span class="n">layers</span><span class="o">.</span><span class="n">Flatten</span><span class="p">(),</span>
+    <span class="n">layers</span><span class="o">.</span><span class="n">Dense</span><span class="p">(</span><span class="mi">128</span><span class="p">,</span> <span class="n">activation</span><span class="o">=</span><span class="s1">'relu'</span><span class="p">),</span>
+    <span class="n">layers</span><span class="o">.</span><span class="n">Dropout</span><span class="p">(</span><span class="mf">0.5</span><span class="p">),</span>
+    <span class="n">layers</span><span class="o">.</span><span class="n">Dense</span><span class="p">(</span><span class="nb">len</span><span class="p">(</span><span class="n">class_names</span><span class="p">),</span> <span class="n">activation</span><span class="o">=</span><span class="s1">'softmax'</span><span class="p">)</span>
+<span class="p">])</span>
+
+<span class="n">model</span><span class="o">.</span><span class="n">compile</span><span class="p">(</span>
+    <span class="n">optimizer</span><span class="o">=</span><span class="s1">'adam'</span><span class="p">,</span>
+    <span class="n">loss</span><span class="o">=</span><span class="s1">'sparse_categorical_crossentropy'</span><span class="p">,</span>
+    <span class="n">metrics</span><span class="o">=</span><span class="p">[</span><span class="s1">'accuracy'</span><span class="p">]</span>
+<span class="p">)</span>
+
+<span class="c1"># เริ่มเทรน</span>
+<span class="n">history</span> <span class="o">=</span> <span class="n">model</span><span class="o">.</span><span class="n">fit</span><span class="p">(</span>
+    <span class="n">train_ds</span><span class="p">,</span>
+    <span class="n">validation_data</span><span class="o">=</span><span class="n">val_ds</span><span class="p">,</span>
+    <span class="n">epochs</span><span class="o">=</span><span class="mi">15</span>
+<span class="p">)</span>
+</pre></div>
+</div>
+</div>
+</div>
+</div>
+<div class="jp-Cell-outputWrapper">
+<div class="jp-Collapser jp-OutputCollapser jp-Cell-outputCollapser">
+</div>
+<div class="jp-OutputArea jp-Cell-outputArea">
+<div class="jp-OutputArea-child">
+<div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
+<div class="jp-RenderedText jp-OutputArea-output" data-mime-type="text/plain" tabindex="0">
+<pre>Epoch 1/15
+</pre>
+</div>
+</div>
+<div class="jp-OutputArea-child">
+<div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
+<div class="jp-RenderedText jp-OutputArea-output" data-mime-type="application/vnd.jupyter.stderr" tabindex="0">
+<pre>C:\Users\lolin\anaconda3\envs\KongpakJP1\Lib\site-packages\keras\src\trainers\epoch_iterator.py:74: UserWarning: `shuffle=True` was passed, but will be ignored since the data `x` was provided as a tf.data.Dataset. The Dataset is expected to already be shuffled (via `.shuffle(buffer_size)`).
+  self.data_adapter = data_adapters.get_data_adapter(
+</pre>
+</div>
+</div>
+<div class="jp-OutputArea-child">
+<div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
+<div class="jp-RenderedText jp-OutputArea-output" data-mime-type="text/plain" tabindex="0">
+<pre><span class="ansi-bold">359/359</span> <span class="ansi-green-fg">━━━━━━━━━━━━━━━━━━━━</span> <span class="ansi-bold">100s</span> 273ms/step - accuracy: 0.2649 - loss: 1.7848 - val_accuracy: 0.3323 - val_loss: 1.6716
+Epoch 2/15
+<span class="ansi-bold">359/359</span> <span class="ansi-green-fg">━━━━━━━━━━━━━━━━━━━━</span> <span class="ansi-bold">76s</span> 211ms/step - accuracy: 0.3757 - loss: 1.5996 - val_accuracy: 0.4379 - val_loss: 1.4848
+Epoch 3/15
+<span class="ansi-bold">359/359</span> <span class="ansi-green-fg">━━━━━━━━━━━━━━━━━━━━</span> <span class="ansi-bold">69s</span> 174ms/step - accuracy: 0.4370 - loss: 1.4613 - val_accuracy: 0.4748 - val_loss: 1.3697
+Epoch 4/15
+<span class="ansi-bold">359/359</span> <span class="ansi-green-fg">━━━━━━━━━━━━━━━━━━━━</span> <span class="ansi-bold">83s</span> 176ms/step - accuracy: 0.4770 - loss: 1.3731 - val_accuracy: 0.4943 - val_loss: 1.3238
+Epoch 5/15
+<span class="ansi-bold">359/359</span> <span class="ansi-green-fg">━━━━━━━━━━━━━━━━━━━━</span> <span class="ansi-bold">83s</span> 231ms/step - accuracy: 0.5060 - loss: 1.2982 - val_accuracy: 0.5095 - val_loss: 1.2747
+Epoch 6/15
+<span class="ansi-bold">359/359</span> <span class="ansi-green-fg">━━━━━━━━━━━━━━━━━━━━</span> <span class="ansi-bold">119s</span> 169ms/step - accuracy: 0.5330 - loss: 1.2304 - val_accuracy: 0.5245 - val_loss: 1.2435
+Epoch 7/15
+<span class="ansi-bold">359/359</span> <span class="ansi-green-fg">━━━━━━━━━━━━━━━━━━━━</span> <span class="ansi-bold">79s</span> 159ms/step - accuracy: 0.5486 - loss: 1.1818 - val_accuracy: 0.5300 - val_loss: 1.2288
+Epoch 8/15
+<span class="ansi-bold">359/359</span> <span class="ansi-green-fg">━━━━━━━━━━━━━━━━━━━━</span> <span class="ansi-bold">57s</span> 159ms/step - accuracy: 0.5697 - loss: 1.1331 - val_accuracy: 0.5344 - val_loss: 1.2149
+Epoch 9/15
+<span class="ansi-bold">359/359</span> <span class="ansi-green-fg">━━━━━━━━━━━━━━━━━━━━</span> <span class="ansi-bold">80s</span> 153ms/step - accuracy: 0.5880 - loss: 1.0856 - val_accuracy: 0.5388 - val_loss: 1.2088
+Epoch 10/15
+<span class="ansi-bold">359/359</span> <span class="ansi-green-fg">━━━━━━━━━━━━━━━━━━━━</span> <span class="ansi-bold">56s</span> 156ms/step - accuracy: 0.6085 - loss: 1.0322 - val_accuracy: 0.5389 - val_loss: 1.2255
+Epoch 11/15
+<span class="ansi-bold">359/359</span> <span class="ansi-green-fg">━━━━━━━━━━━━━━━━━━━━</span> <span class="ansi-bold">84s</span> 160ms/step - accuracy: 0.6242 - loss: 0.9846 - val_accuracy: 0.5537 - val_loss: 1.2131
+Epoch 12/15
+<span class="ansi-bold">359/359</span> <span class="ansi-green-fg">━━━━━━━━━━━━━━━━━━━━</span> <span class="ansi-bold">55s</span> 152ms/step - accuracy: 0.6408 - loss: 0.9428 - val_accuracy: 0.5628 - val_loss: 1.2279
+Epoch 13/15
+<span class="ansi-bold">359/359</span> <span class="ansi-green-fg">━━━━━━━━━━━━━━━━━━━━</span> <span class="ansi-bold">55s</span> 153ms/step - accuracy: 0.6608 - loss: 0.8957 - val_accuracy: 0.5577 - val_loss: 1.2191
+Epoch 14/15
+<span class="ansi-bold">359/359</span> <span class="ansi-green-fg">━━━━━━━━━━━━━━━━━━━━</span> <span class="ansi-bold">82s</span> 154ms/step - accuracy: 0.6759 - loss: 0.8565 - val_accuracy: 0.5497 - val_loss: 1.2929
+Epoch 15/15
+<span class="ansi-bold">359/359</span> <span class="ansi-green-fg">━━━━━━━━━━━━━━━━━━━━</span> <span class="ansi-bold">54s</span> 151ms/step - accuracy: 0.6898 - loss: 0.8117 - val_accuracy: 0.5588 - val_loss: 1.3041
+</pre>
+</div>
+</div>
+</div>
+</div>
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=1d82ff2a-9a8b-4635-9a1d-542a8cb873ba">
+<div class="jp-Cell-inputWrapper" tabindex="0">
+<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
+</div>
+<div class="jp-InputArea jp-Cell-inputArea">
+<div class="jp-InputPrompt jp-InputArea-prompt">In [5]:</div>
+<div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
+<div class="cm-editor cm-s-jupyter">
+<div class="highlight hl-ipython3"><pre><span></span><span class="n">test_loss</span><span class="p">,</span> <span class="n">test_acc</span> <span class="o">=</span> <span class="n">model</span><span class="o">.</span><span class="n">evaluate</span><span class="p">(</span><span class="n">test_ds</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"Test accuracy: </span><span class="si">{</span><span class="n">test_acc</span><span class="si">:</span><span class="s2">.4f</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
+</pre></div>
+</div>
+</div>
+</div>
+</div>
+<div class="jp-Cell-outputWrapper">
+<div class="jp-Collapser jp-OutputCollapser jp-Cell-outputCollapser">
+</div>
+<div class="jp-OutputArea jp-Cell-outputArea">
+<div class="jp-OutputArea-child">
+<div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
+<div class="jp-RenderedText jp-OutputArea-output" data-mime-type="text/plain" tabindex="0">
+<pre><span class="ansi-bold">113/113</span> <span class="ansi-green-fg">━━━━━━━━━━━━━━━━━━━━</span> <span class="ansi-bold">21s</span> 184ms/step - accuracy: 0.5574 - loss: 1.3060
+Test accuracy: 0.5574
+</pre>
+</div>
+</div>
+</div>
+</div>
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=54870c91-e6e2-467d-8a69-75052b4dec77">
+<div class="jp-Cell-inputWrapper" tabindex="0">
+<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
+</div>
+<div class="jp-InputArea jp-Cell-inputArea">
+<div class="jp-InputPrompt jp-InputArea-prompt">In [7]:</div>
+<div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
+<div class="cm-editor cm-s-jupyter">
+<div class="highlight hl-ipython3"><pre><span></span><span class="o">!</span>pip<span class="w"> </span>install<span class="w"> </span>pandas<span class="w"> </span>matplotlib<span class="w"> </span>seaborn<span class="w"> </span>scikit-learn
+</pre></div>
+</div>
+</div>
+</div>
+</div>
+<div class="jp-Cell-outputWrapper">
+<div class="jp-Collapser jp-OutputCollapser jp-Cell-outputCollapser">
+</div>
+<div class="jp-OutputArea jp-Cell-outputArea">
+<div class="jp-OutputArea-child">
+<div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
+<div class="jp-RenderedText jp-OutputArea-output" data-mime-type="text/plain" tabindex="0">
+<pre>Collecting pandas
+  Downloading pandas-3.1.2-cp311-cp311-win_amd64.whl.metadata (16 kB)
+Requirement already satisfied: matplotlib in C:\Users\lolin\anaconda3\envs\KongpakJP1\Lib\site-packages (3.11.2)
+Collecting seaborn
+  Downloading seaborn-0.13.2-py3-none-any.whl.metadata (5.4 kB)
+Collecting scikit-learn
+  Downloading scikit_learn-1.9.1-cp311-cp311-win_amd64.whl.metadata (9.3 kB)
+Requirement already satisfied: numpy&gt;=2.0.2 in C:\Users\lolin\anaconda3\envs\KongpakJP1\Lib\site-packages (from pandas) (2.4.6)
+Requirement already satisfied: python-dateutil&gt;=2.9.0 in C:\Users\lolin\anaconda3\envs\KongpakJP1\Lib\site-packages (from pandas) (4.0.0)
+Requirement already satisfied: tzdata in C:\Users\lolin\anaconda3\envs\KongpakJP1\Lib\site-packages (from pandas) (2026.6)
+Requirement already satisfied: contourpy&gt;=1.0.1 in C:\Users\lolin\anaconda3\envs\KongpakJP1\Lib\site-packages (from matplotlib) (1.3.3)
+Requirement already satisfied: cycler&gt;=0.10 in C:\Users\lolin\anaconda3\envs\KongpakJP1\Lib\site-packages (from matplotlib) (0.12.1)
+Requirement already satisfied: fonttools&gt;=4.28.2 in C:\Users\lolin\anaconda3\envs\KongpakJP1\Lib\site-packages (from matplotlib) (4.69.1)
+Requirement already satisfied: kiwisolver&gt;=1.3.1 in C:\Users\lolin\anaconda3\envs\KongpakJP1\Lib\site-packages (from matplotlib) (1.5.1)
+Requirement already satisfied: packaging&gt;=20.0 in C:\Users\lolin\anaconda3\envs\KongpakJP1\Lib\site-packages (from matplotlib) (26.3)
+Requirement already satisfied: pillow&gt;=9 in C:\Users\lolin\anaconda3\envs\KongpakJP1\Lib\site-packages (from matplotlib) (13.0.0)
+Requirement already satisfied: pyparsing&gt;=3 in C:\Users\lolin\anaconda3\envs\KongpakJP1\Lib\site-packages (from matplotlib) (3.3.3)
+Collecting scipy&gt;=1.10.0 (from scikit-learn)
+  Downloading scipy-1.17.1-cp311-cp311-win_amd64.whl.metadata (60 kB)
+Collecting joblib&gt;=1.4.0 (from scikit-learn)
+  Downloading joblib-1.6.0-py3-none-any.whl.metadata (6.5 kB)
+Collecting narwhals&gt;=2.0.1 (from scikit-learn)
+  Downloading narwhals-2.31.0-py3-none-any.whl.metadata (15 kB)
+Collecting threadpoolctl&gt;=3.5.0 (from scikit-learn)
+  Downloading threadpoolctl-3.8.0-py3-none-any.whl.metadata (29 kB)
+Collecting cloudpickle&gt;=3.0 (from joblib&gt;=1.4.0-&gt;scikit-learn)
+  Downloading cloudpickle-3.1.3-py3-none-any.whl.metadata (7.1 kB)
+Downloading pandas-3.1.2-cp311-cp311-win_amd64.whl (10.9 MB)
+   ---------------------------------------- 0.0/10.9 MB ? eta -:--:--
+   - -------------------------------------- 0.5/10.9 MB 5.6 MB/s eta 0:00:02
+   --------- ------------------------------ 2.6/10.9 MB 7.6 MB/s eta 0:00:02
+   --------------- ------------------------ 4.2/10.9 MB 7.0 MB/s eta 0:00:01
+   --------------------- ------------------ 5.8/10.9 MB 7.0 MB/s eta 0:00:01
+   ------------------------ --------------- 6.6/10.9 MB 6.6 MB/s eta 0:00:01
+   ------------------------- -------------- 7.1/10.9 MB 5.9 MB/s eta 0:00:01
+   --------------------------- ------------ 7.6/10.9 MB 5.1 MB/s eta 0:00:01
+   ---------------------------- ----------- 7.9/10.9 MB 4.8 MB/s eta 0:00:01
+   ------------------------------ --------- 8.4/10.9 MB 4.4 MB/s eta 0:00:01
+   ------------------------------- -------- 8.7/10.9 MB 4.3 MB/s eta 0:00:01
+   --------------------------------- ------ 9.2/10.9 MB 4.0 MB/s eta 0:00:01
+   ----------------------------------- ---- 9.7/10.9 MB 3.8 MB/s eta 0:00:01
+   ------------------------------------ --- 10.0/10.9 MB 3.7 MB/s eta 0:00:01
+   -------------------------------------- - 10.5/10.9 MB 3.6 MB/s eta 0:00:01
+   ---------------------------------------- 10.9/10.9 MB 3.4 MB/s  0:00:03
+Downloading seaborn-0.13.2-py3-none-any.whl (294 kB)
+Downloading scikit_learn-1.9.1-cp311-cp311-win_amd64.whl (8.3 MB)
+   ---------------------------------------- 0.0/8.3 MB ? eta -:--:--
+   -- ------------------------------------- 0.5/8.3 MB 2.4 MB/s eta 0:00:04
+   --- ------------------------------------ 0.8/8.3 MB 2.6 MB/s eta 0:00:03
+   ------ --------------------------------- 1.3/8.3 MB 2.2 MB/s eta 0:00:04
+   -------- ------------------------------- 1.8/8.3 MB 2.3 MB/s eta 0:00:03
+   ----------- ---------------------------- 2.4/8.3 MB 2.3 MB/s eta 0:00:03
+   ------------- -------------------------- 2.9/8.3 MB 2.3 MB/s eta 0:00:03
+   ---------------- ----------------------- 3.4/8.3 MB 2.4 MB/s eta 0:00:03
+   ------------------ --------------------- 3.9/8.3 MB 2.4 MB/s eta 0:00:02
+   ---------------------- ----------------- 4.7/8.3 MB 2.5 MB/s eta 0:00:02
+   ------------------------- -------------- 5.2/8.3 MB 2.5 MB/s eta 0:00:02
+   --------------------------- ------------ 5.8/8.3 MB 2.5 MB/s eta 0:00:02
+   ------------------------------ --------- 6.3/8.3 MB 2.5 MB/s eta 0:00:01
+   --------------------------------- ------ 7.1/8.3 MB 2.6 MB/s eta 0:00:01
+   ------------------------------------ --- 7.6/8.3 MB 2.6 MB/s eta 0:00:01
+   ---------------------------------------  8.1/8.3 MB 2.6 MB/s eta 0:00:01
+   ---------------------------------------- 8.3/8.3 MB 2.6 MB/s  0:00:03
+Downloading joblib-1.6.0-py3-none-any.whl (306 kB)
+Downloading cloudpickle-3.1.3-py3-none-any.whl (22 kB)
+Downloading narwhals-2.31.0-py3-none-any.whl (510 kB)
+Downloading scipy-1.17.1-cp311-cp311-win_amd64.whl (36.6 MB)
+   ---------------------------------------- 0.0/36.6 MB ? eta -:--:--
+    --------------------------------------- 0.5/36.6 MB 2.8 MB/s eta 0:00:13
+   - -------------------------------------- 1.3/36.6 MB 2.9 MB/s eta 0:00:13
+   -- ------------------------------------- 1.8/36.6 MB 2.8 MB/s eta 0:00:13
+   -- ------------------------------------- 2.1/36.6 MB 2.7 MB/s eta 0:00:13
+   -- ------------------------------------- 2.6/36.6 MB 2.6 MB/s eta 0:00:14
+   --- ------------------------------------ 3.1/36.6 MB 2.6 MB/s eta 0:00:14
+   ---- ----------------------------------- 3.9/36.6 MB 2.6 MB/s eta 0:00:13
+   ---- ----------------------------------- 4.5/36.6 MB 2.6 MB/s eta 0:00:13
+   ----- ---------------------------------- 5.0/36.6 MB 2.5 MB/s eta 0:00:13
+   ------ --------------------------------- 5.5/36.6 MB 2.6 MB/s eta 0:00:12
+   ------ --------------------------------- 6.3/36.6 MB 2.6 MB/s eta 0:00:12
+   ------- -------------------------------- 6.8/36.6 MB 2.7 MB/s eta 0:00:12
+   -------- ------------------------------- 7.3/36.6 MB 2.6 MB/s eta 0:00:12
+   -------- ------------------------------- 7.9/36.6 MB 2.6 MB/s eta 0:00:11
+   --------- ------------------------------ 8.7/36.6 MB 2.7 MB/s eta 0:00:11
+   ---------- ----------------------------- 9.4/36.6 MB 2.7 MB/s eta 0:00:10
+   ---------- ----------------------------- 10.0/36.6 MB 2.7 MB/s eta 0:00:10
+   ----------- ---------------------------- 10.7/36.6 MB 2.8 MB/s eta 0:00:10
+   ------------ --------------------------- 11.3/36.6 MB 2.8 MB/s eta 0:00:10
+   ------------- -------------------------- 12.1/36.6 MB 2.8 MB/s eta 0:00:09
+   ------------- -------------------------- 12.6/36.6 MB 2.8 MB/s eta 0:00:09
+   -------------- ------------------------- 13.4/36.6 MB 2.8 MB/s eta 0:00:09
+   --------------- ------------------------ 13.9/36.6 MB 2.8 MB/s eta 0:00:09
+   ---------------- ----------------------- 14.7/36.6 MB 2.8 MB/s eta 0:00:08
+   ---------------- ----------------------- 15.2/36.6 MB 2.8 MB/s eta 0:00:08
+   ----------------- ---------------------- 16.0/36.6 MB 2.8 MB/s eta 0:00:08
+   ------------------ --------------------- 16.5/36.6 MB 2.9 MB/s eta 0:00:08
+   ------------------ --------------------- 17.3/36.6 MB 2.9 MB/s eta 0:00:07
+   ------------------- -------------------- 18.1/36.6 MB 2.9 MB/s eta 0:00:07
+   -------------------- ------------------- 18.9/36.6 MB 2.9 MB/s eta 0:00:07
+   --------------------- ------------------ 19.4/36.6 MB 2.9 MB/s eta 0:00:06
+   ---------------------- ----------------- 20.2/36.6 MB 2.9 MB/s eta 0:00:06
+   ---------------------- ----------------- 21.0/36.6 MB 2.9 MB/s eta 0:00:06
+   ----------------------- ---------------- 21.8/36.6 MB 3.0 MB/s eta 0:00:06
+   ------------------------ --------------- 22.5/36.6 MB 3.0 MB/s eta 0:00:05
+   ------------------------- -------------- 23.1/36.6 MB 3.0 MB/s eta 0:00:05
+   -------------------------- ------------- 23.9/36.6 MB 3.0 MB/s eta 0:00:05
+   -------------------------- ------------- 24.6/36.6 MB 3.0 MB/s eta 0:00:04
+   --------------------------- ------------ 25.4/36.6 MB 3.0 MB/s eta 0:00:04
+   ---------------------------- ----------- 26.2/36.6 MB 3.0 MB/s eta 0:00:04
+   ----------------------------- ---------- 27.3/36.6 MB 3.1 MB/s eta 0:00:04
+   ------------------------------ --------- 28.0/36.6 MB 3.1 MB/s eta 0:00:03
+   ------------------------------- -------- 28.8/36.6 MB 3.1 MB/s eta 0:00:03
+   -------------------------------- ------- 29.6/36.6 MB 3.1 MB/s eta 0:00:03
+   --------------------------------- ------ 30.4/36.6 MB 3.1 MB/s eta 0:00:02
+   ---------------------------------- ----- 31.5/36.6 MB 3.2 MB/s eta 0:00:02
+   ----------------------------------- ---- 32.2/36.6 MB 3.2 MB/s eta 0:00:02
+   ------------------------------------ --- 33.0/36.6 MB 3.2 MB/s eta 0:00:02
+   ------------------------------------- -- 34.1/36.6 MB 3.2 MB/s eta 0:00:01
+   -------------------------------------- - 34.9/36.6 MB 3.2 MB/s eta 0:00:01
+   ---------------------------------------  35.9/36.6 MB 3.3 MB/s eta 0:00:01
+   ---------------------------------------- 36.6/36.6 MB 3.3 MB/s  0:00:11
+Downloading threadpoolctl-3.8.0-py3-none-any.whl (32 kB)
+Installing collected packages: threadpoolctl, scipy, narwhals, cloudpickle, pandas, joblib, seaborn, scikit-learn
+
+   ----- ---------------------------------- 1/8 [scipy]
+   ----- ---------------------------------- 1/8 [scipy]
+   ----- ---------------------------------- 1/8 [scipy]
+   ----- ---------------------------------- 1/8 [scipy]
+   ----- ---------------------------------- 1/8 [scipy]
+   ----- ---------------------------------- 1/8 [scipy]
+   ----- ---------------------------------- 1/8 [scipy]
+   ----- ---------------------------------- 1/8 [scipy]
+   ----- ---------------------------------- 1/8 [scipy]
+   ----- ---------------------------------- 1/8 [scipy]
+   ----- ---------------------------------- 1/8 [scipy]
+   ----- ---------------------------------- 1/8 [scipy]
+   ----- ---------------------------------- 1/8 [scipy]
+   ----- ---------------------------------- 1/8 [scipy]
+   ----- ---------------------------------- 1/8 [scipy]
+   ----- ---------------------------------- 1/8 [scipy]
+   ----- ---------------------------------- 1/8 [scipy]
+   ----- ---------------------------------- 1/8 [scipy]
+   ----- ---------------------------------- 1/8 [scipy]
+   ----- ---------------------------------- 1/8 [scipy]
+   ----- ---------------------------------- 1/8 [scipy]
+   ----- ---------------------------------- 1/8 [scipy]
+   ----- ---------------------------------- 1/8 [scipy]
+   ----- ---------------------------------- 1/8 [scipy]
+   ----- ---------------------------------- 1/8 [scipy]
+   ----- ---------------------------------- 1/8 [scipy]
+   ----- ---------------------------------- 1/8 [scipy]
+   ----- ---------------------------------- 1/8 [scipy]
+   ----- ---------------------------------- 1/8 [scipy]
+   ----- ---------------------------------- 1/8 [scipy]
+   ----- ---------------------------------- 1/8 [scipy]
+   ----- ---------------------------------- 1/8 [scipy]
+   ----- ---------------------------------- 1/8 [scipy]
+   ----- ---------------------------------- 1/8 [scipy]
+   ----- ---------------------------------- 1/8 [scipy]
+   ----- ---------------------------------- 1/8 [scipy]
+   ----- ---------------------------------- 1/8 [scipy]
+   ----- ---------------------------------- 1/8 [scipy]
+   ----- ---------------------------------- 1/8 [scipy]
+   ----- ---------------------------------- 1/8 [scipy]
+   ----- ---------------------------------- 1/8 [scipy]
+   ----- ---------------------------------- 1/8 [scipy]
+   ----- ---------------------------------- 1/8 [scipy]
+   ----- ---------------------------------- 1/8 [scipy]
+   ----- ---------------------------------- 1/8 [scipy]
+   ----- ---------------------------------- 1/8 [scipy]
+   ----- ---------------------------------- 1/8 [scipy]
+   ----- ---------------------------------- 1/8 [scipy]
+   ----- ---------------------------------- 1/8 [scipy]
+   ----- ---------------------------------- 1/8 [scipy]
+   ----- ---------------------------------- 1/8 [scipy]
+   ----- ---------------------------------- 1/8 [scipy]
+   ----- ---------------------------------- 1/8 [scipy]
+   ----- ---------------------------------- 1/8 [scipy]
+   ----- ---------------------------------- 1/8 [scipy]
+   ----- ---------------------------------- 1/8 [scipy]
+   ----- ---------------------------------- 1/8 [scipy]
+   ----- ---------------------------------- 1/8 [scipy]
+   ----- ---------------------------------- 1/8 [scipy]
+   ----- ---------------------------------- 1/8 [scipy]
+   ----- ---------------------------------- 1/8 [scipy]
+   ----- ---------------------------------- 1/8 [scipy]
+   ----- ---------------------------------- 1/8 [scipy]
+   ----- ---------------------------------- 1/8 [scipy]
+   ----- ---------------------------------- 1/8 [scipy]
+   ----- ---------------------------------- 1/8 [scipy]
+   ----- ---------------------------------- 1/8 [scipy]
+   ----- ---------------------------------- 1/8 [scipy]
+   ----- ---------------------------------- 1/8 [scipy]
+   ----- ---------------------------------- 1/8 [scipy]
+   ----- ---------------------------------- 1/8 [scipy]
+   ----- ---------------------------------- 1/8 [scipy]
+   ----- ---------------------------------- 1/8 [scipy]
+   ----- ---------------------------------- 1/8 [scipy]
+   ----- ---------------------------------- 1/8 [scipy]
+   ----- ---------------------------------- 1/8 [scipy]
+   ----- ---------------------------------- 1/8 [scipy]
+   ----- ---------------------------------- 1/8 [scipy]
+   ----- ---------------------------------- 1/8 [scipy]
+   ----- ---------------------------------- 1/8 [scipy]
+   ----- ---------------------------------- 1/8 [scipy]
+   ----- ---------------------------------- 1/8 [scipy]
+   ----- ---------------------------------- 1/8 [scipy]
+   ----- ---------------------------------- 1/8 [scipy]
+   ----- ---------------------------------- 1/8 [scipy]
+   ----- ---------------------------------- 1/8 [scipy]
+   ----- ---------------------------------- 1/8 [scipy]
+   ----- ---------------------------------- 1/8 [scipy]
+   ----- ---------------------------------- 1/8 [scipy]
+   ----- ---------------------------------- 1/8 [scipy]
+   ----- ---------------------------------- 1/8 [scipy]
+   ----- ---------------------------------- 1/8 [scipy]
+   ----- ---------------------------------- 1/8 [scipy]
+   ----- ---------------------------------- 1/8 [scipy]
+   ---------- ----------------------------- 2/8 [narwhals]
+   ---------- ----------------------------- 2/8 [narwhals]
+   ---------- ----------------------------- 2/8 [narwhals]
+   ---------- ----------------------------- 2/8 [narwhals]
+   ---------- ----------------------------- 2/8 [narwhals]
+   ---------- ----------------------------- 2/8 [narwhals]
+   ---------- ----------------------------- 2/8 [narwhals]
+   ---------- ----------------------------- 2/8 [narwhals]
+   ---------- ----------------------------- 2/8 [narwhals]
+   ---------- ----------------------------- 2/8 [narwhals]
+   ---------- ----------------------------- 2/8 [narwhals]
+   ---------- ----------------------------- 2/8 [narwhals]
+   -------------------- ------------------- 4/8 [pandas]
+   -------------------- ------------------- 4/8 [pandas]
+   -------------------- ------------------- 4/8 [pandas]
+   -------------------- ------------------- 4/8 [pandas]
+   -------------------- ------------------- 4/8 [pandas]
+   -------------------- ------------------- 4/8 [pandas]
+   -------------------- ------------------- 4/8 [pandas]
+   -------------------- ------------------- 4/8 [pandas]
+   -------------------- ------------------- 4/8 [pandas]
+   -------------------- ------------------- 4/8 [pandas]
+   -------------------- ------------------- 4/8 [pandas]
+   -------------------- ------------------- 4/8 [pandas]
+   -------------------- ------------------- 4/8 [pandas]
+   -------------------- ------------------- 4/8 [pandas]
+   -------------------- ------------------- 4/8 [pandas]
+   -------------------- ------------------- 4/8 [pandas]
+   -------------------- ------------------- 4/8 [pandas]
+   -------------------- ------------------- 4/8 [pandas]
+   -------------------- ------------------- 4/8 [pandas]
+   -------------------- ------------------- 4/8 [pandas]
+   -------------------- ------------------- 4/8 [pandas]
+   -------------------- ------------------- 4/8 [pandas]
+   -------------------- ------------------- 4/8 [pandas]
+   -------------------- ------------------- 4/8 [pandas]
+   -------------------- ------------------- 4/8 [pandas]
+   -------------------- ------------------- 4/8 [pandas]
+   -------------------- ------------------- 4/8 [pandas]
+   -------------------- ------------------- 4/8 [pandas]
+   -------------------- ------------------- 4/8 [pandas]
+   -------------------- ------------------- 4/8 [pandas]
+   -------------------- ------------------- 4/8 [pandas]
+   -------------------- ------------------- 4/8 [pandas]
+   -------------------- ------------------- 4/8 [pandas]
+   -------------------- ------------------- 4/8 [pandas]
+   -------------------- ------------------- 4/8 [pandas]
+   -------------------- ------------------- 4/8 [pandas]
+   -------------------- ------------------- 4/8 [pandas]
+   -------------------- ------------------- 4/8 [pandas]
+   -------------------- ------------------- 4/8 [pandas]
+   -------------------- ------------------- 4/8 [pandas]
+   -------------------- ------------------- 4/8 [pandas]
+   -------------------- ------------------- 4/8 [pandas]
+   -------------------- ------------------- 4/8 [pandas]
+   -------------------- ------------------- 4/8 [pandas]
+   -------------------- ------------------- 4/8 [pandas]
+   -------------------- ------------------- 4/8 [pandas]
+   -------------------- ------------------- 4/8 [pandas]
+   -------------------- ------------------- 4/8 [pandas]
+   -------------------- ------------------- 4/8 [pandas]
+   -------------------- ------------------- 4/8 [pandas]
+   -------------------- ------------------- 4/8 [pandas]
+   -------------------- ------------------- 4/8 [pandas]
+   -------------------- ------------------- 4/8 [pandas]
+   -------------------- ------------------- 4/8 [pandas]
+   -------------------- ------------------- 4/8 [pandas]
+   -------------------- ------------------- 4/8 [pandas]
+   -------------------- ------------------- 4/8 [pandas]
+   -------------------- ------------------- 4/8 [pandas]
+   -------------------- ------------------- 4/8 [pandas]
+   -------------------- ------------------- 4/8 [pandas]
+   -------------------- ------------------- 4/8 [pandas]
+   -------------------- ------------------- 4/8 [pandas]
+   -------------------- ------------------- 4/8 [pandas]
+   -------------------- ------------------- 4/8 [pandas]
+   -------------------- ------------------- 4/8 [pandas]
+   -------------------- ------------------- 4/8 [pandas]
+   -------------------- ------------------- 4/8 [pandas]
+   -------------------- ------------------- 4/8 [pandas]
+   -------------------- ------------------- 4/8 [pandas]
+   -------------------- ------------------- 4/8 [pandas]
+   -------------------- ------------------- 4/8 [pandas]
+   -------------------- ------------------- 4/8 [pandas]
+   -------------------- ------------------- 4/8 [pandas]
+   -------------------- ------------------- 4/8 [pandas]
+   -------------------- ------------------- 4/8 [pandas]
+   -------------------- ------------------- 4/8 [pandas]
+   -------------------- ------------------- 4/8 [pandas]
+   -------------------- ------------------- 4/8 [pandas]
+   -------------------- ------------------- 4/8 [pandas]
+   -------------------- ------------------- 4/8 [pandas]
+   -------------------- ------------------- 4/8 [pandas]
+   -------------------- ------------------- 4/8 [pandas]
+   -------------------- ------------------- 4/8 [pandas]
+   -------------------- ------------------- 4/8 [pandas]
+   -------------------- ------------------- 4/8 [pandas]
+   -------------------- ------------------- 4/8 [pandas]
+   -------------------- ------------------- 4/8 [pandas]
+   -------------------- ------------------- 4/8 [pandas]
+   -------------------- ------------------- 4/8 [pandas]
+   -------------------- ------------------- 4/8 [pandas]
+   -------------------- ------------------- 4/8 [pandas]
+   -------------------- ------------------- 4/8 [pandas]
+   -------------------- ------------------- 4/8 [pandas]
+   -------------------- ------------------- 4/8 [pandas]
+   -------------------- ------------------- 4/8 [pandas]
+   -------------------- ------------------- 4/8 [pandas]
+   -------------------- ------------------- 4/8 [pandas]
+   -------------------- ------------------- 4/8 [pandas]
+   -------------------- ------------------- 4/8 [pandas]
+   -------------------- ------------------- 4/8 [pandas]
+   -------------------- ------------------- 4/8 [pandas]
+   -------------------- ------------------- 4/8 [pandas]
+   -------------------- ------------------- 4/8 [pandas]
+   -------------------- ------------------- 4/8 [pandas]
+   -------------------- ------------------- 4/8 [pandas]
+   -------------------- ------------------- 4/8 [pandas]
+   -------------------- ------------------- 4/8 [pandas]
+   -------------------- ------------------- 4/8 [pandas]
+   -------------------- ------------------- 4/8 [pandas]
+   -------------------- ------------------- 4/8 [pandas]
+   -------------------- ------------------- 4/8 [pandas]
+   -------------------- ------------------- 4/8 [pandas]
+   -------------------- ------------------- 4/8 [pandas]
+   -------------------- ------------------- 4/8 [pandas]
+   -------------------- ------------------- 4/8 [pandas]
+   ------------------------- -------------- 5/8 [joblib]
+   ------------------------- -------------- 5/8 [joblib]
+   ------------------------- -------------- 5/8 [joblib]
+   ------------------------- -------------- 5/8 [joblib]
+   ------------------------- -------------- 5/8 [joblib]
+   ------------------------------ --------- 6/8 [seaborn]
+   ------------------------------ --------- 6/8 [seaborn]
+   ------------------------------ --------- 6/8 [seaborn]
+   ------------------------------ --------- 6/8 [seaborn]
+   ------------------------------ --------- 6/8 [seaborn]
+   ----------------------------------- ---- 7/8 [scikit-learn]
+   ----------------------------------- ---- 7/8 [scikit-learn]
+   ----------------------------------- ---- 7/8 [scikit-learn]
+   ----------------------------------- ---- 7/8 [scikit-learn]
+   ----------------------------------- ---- 7/8 [scikit-learn]
+   ----------------------------------- ---- 7/8 [scikit-learn]
+   ----------------------------------- ---- 7/8 [scikit-learn]
+   ----------------------------------- ---- 7/8 [scikit-learn]
+   ----------------------------------- ---- 7/8 [scikit-learn]
+   ----------------------------------- ---- 7/8 [scikit-learn]
+   ----------------------------------- ---- 7/8 [scikit-learn]
+   ----------------------------------- ---- 7/8 [scikit-learn]
+   ----------------------------------- ---- 7/8 [scikit-learn]
+   ----------------------------------- ---- 7/8 [scikit-learn]
+   ----------------------------------- ---- 7/8 [scikit-learn]
+   ----------------------------------- ---- 7/8 [scikit-learn]
+   ----------------------------------- ---- 7/8 [scikit-learn]
+   ----------------------------------- ---- 7/8 [scikit-learn]
+   ----------------------------------- ---- 7/8 [scikit-learn]
+   ----------------------------------- ---- 7/8 [scikit-learn]
+   ----------------------------------- ---- 7/8 [scikit-learn]
+   ----------------------------------- ---- 7/8 [scikit-learn]
+   ----------------------------------- ---- 7/8 [scikit-learn]
+   ----------------------------------- ---- 7/8 [scikit-learn]
+   ----------------------------------- ---- 7/8 [scikit-learn]
+   ----------------------------------- ---- 7/8 [scikit-learn]
+   ----------------------------------- ---- 7/8 [scikit-learn]
+   ----------------------------------- ---- 7/8 [scikit-learn]
+   ----------------------------------- ---- 7/8 [scikit-learn]
+   ----------------------------------- ---- 7/8 [scikit-learn]
+   ----------------------------------- ---- 7/8 [scikit-learn]
+   ----------------------------------- ---- 7/8 [scikit-learn]
+   ----------------------------------- ---- 7/8 [scikit-learn]
+   ----------------------------------- ---- 7/8 [scikit-learn]
+   ----------------------------------- ---- 7/8 [scikit-learn]
+   ----------------------------------- ---- 7/8 [scikit-learn]
+   ----------------------------------- ---- 7/8 [scikit-learn]
+   ----------------------------------- ---- 7/8 [scikit-learn]
+   ----------------------------------- ---- 7/8 [scikit-learn]
+   ----------------------------------- ---- 7/8 [scikit-learn]
+   ----------------------------------- ---- 7/8 [scikit-learn]
+   ----------------------------------- ---- 7/8 [scikit-learn]
+   ----------------------------------- ---- 7/8 [scikit-learn]
+   ----------------------------------- ---- 7/8 [scikit-learn]
+   ----------------------------------- ---- 7/8 [scikit-learn]
+   ----------------------------------- ---- 7/8 [scikit-learn]
+   ----------------------------------- ---- 7/8 [scikit-learn]
+   ----------------------------------- ---- 7/8 [scikit-learn]
+   ----------------------------------- ---- 7/8 [scikit-learn]
+   ----------------------------------- ---- 7/8 [scikit-learn]
+   ----------------------------------- ---- 7/8 [scikit-learn]
+   ----------------------------------- ---- 7/8 [scikit-learn]
+   ----------------------------------- ---- 7/8 [scikit-learn]
+   ----------------------------------- ---- 7/8 [scikit-learn]
+   ----------------------------------- ---- 7/8 [scikit-learn]
+   ----------------------------------- ---- 7/8 [scikit-learn]
+   ----------------------------------- ---- 7/8 [scikit-learn]
+   ----------------------------------- ---- 7/8 [scikit-learn]
+   ----------------------------------- ---- 7/8 [scikit-learn]
+   ----------------------------------- ---- 7/8 [scikit-learn]
+   ----------------------------------- ---- 7/8 [scikit-learn]
+   ----------------------------------- ---- 7/8 [scikit-learn]
+   ----------------------------------- ---- 7/8 [scikit-learn]
+   ---------------------------------------- 8/8 [scikit-learn]
+
+Successfully installed cloudpickle-3.1.3 joblib-1.6.0 narwhals-2.31.0 pandas-3.1.2 scikit-learn-1.9.1 scipy-1.17.1 seaborn-0.13.2 threadpoolctl-3.8.0
+</pre>
+</div>
+</div>
+</div>
+</div>
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=16d396dc-1918-4ebe-934f-d3fa031e3eb0">
+<div class="jp-Cell-inputWrapper" tabindex="0">
+<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
+</div>
+<div class="jp-InputArea jp-Cell-inputArea">
+<div class="jp-InputPrompt jp-InputArea-prompt">In [1]:</div>
+<div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
+<div class="cm-editor cm-s-jupyter">
+<div class="highlight hl-ipython3"><pre><span></span><span class="kn">import</span><span class="w"> </span><span class="nn">tensorflow</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">tf</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"GPUs:"</span><span class="p">,</span> <span class="n">tf</span><span class="o">.</span><span class="n">config</span><span class="o">.</span><span class="n">list_physical_devices</span><span class="p">(</span><span class="s1">'GPU'</span><span class="p">))</span>
+</pre></div>
+</div>
+</div>
+</div>
+</div>
+<div class="jp-Cell-outputWrapper">
+<div class="jp-Collapser jp-OutputCollapser jp-Cell-outputCollapser">
+</div>
+<div class="jp-OutputArea jp-Cell-outputArea">
+<div class="jp-OutputArea-child">
+<div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
+<div class="jp-RenderedText jp-OutputArea-output" data-mime-type="text/plain" tabindex="0">
+<pre>WARNING:tensorflow:TensorFlow GPU support is not available on native Windows for TensorFlow &gt;= 2.11. Even if CUDA/cuDNN are installed, GPU will not be used. Please use WSL2 or the TensorFlow-DirectML plugin.
+GPUs: []
+</pre>
+</div>
+</div>
+</div>
+</div>
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=2314b30f-c0cf-44b7-b9e4-7c0c74cf2587">
+<div class="jp-Cell-inputWrapper" tabindex="0">
+<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
+</div>
+<div class="jp-InputArea jp-Cell-inputArea">
+<div class="jp-InputPrompt jp-InputArea-prompt">In [2]:</div>
+<div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
+<div class="cm-editor cm-s-jupyter">
+<div class="highlight hl-ipython3"><pre><span></span><span class="kn">import</span><span class="w"> </span><span class="nn">os</span>
+<span class="kn">import</span><span class="w"> </span><span class="nn">kagglehub</span>
+<span class="kn">import</span><span class="w"> </span><span class="nn">tensorflow</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">tf</span>
+
+<span class="nb">print</span><span class="p">(</span><span class="s2">"GPUs:"</span><span class="p">,</span> <span class="n">tf</span><span class="o">.</span><span class="n">config</span><span class="o">.</span><span class="n">list_physical_devices</span><span class="p">(</span><span class="s1">'GPU'</span><span class="p">))</span>
+
+<span class="n">path</span> <span class="o">=</span> <span class="n">kagglehub</span><span class="o">.</span><span class="n">dataset_download</span><span class="p">(</span><span class="s2">"msambare/fer2013"</span><span class="p">)</span>
+<span class="n">train_dir</span> <span class="o">=</span> <span class="n">os</span><span class="o">.</span><span class="n">path</span><span class="o">.</span><span class="n">join</span><span class="p">(</span><span class="n">path</span><span class="p">,</span> <span class="s1">'train'</span><span class="p">)</span>
+<span class="n">test_dir</span> <span class="o">=</span> <span class="n">os</span><span class="o">.</span><span class="n">path</span><span class="o">.</span><span class="n">join</span><span class="p">(</span><span class="n">path</span><span class="p">,</span> <span class="s1">'test'</span><span class="p">)</span>
+
+<span class="n">img_size</span> <span class="o">=</span> <span class="p">(</span><span class="mi">48</span><span class="p">,</span> <span class="mi">48</span><span class="p">)</span>
+<span class="n">batch_size</span> <span class="o">=</span> <span class="mi">64</span>
+
+<span class="n">train_ds</span> <span class="o">=</span> <span class="n">tf</span><span class="o">.</span><span class="n">keras</span><span class="o">.</span><span class="n">utils</span><span class="o">.</span><span class="n">image_dataset_from_directory</span><span class="p">(</span>
+    <span class="n">train_dir</span><span class="p">,</span>
+    <span class="n">color_mode</span><span class="o">=</span><span class="s1">'grayscale'</span><span class="p">,</span>
+    <span class="n">image_size</span><span class="o">=</span><span class="n">img_size</span><span class="p">,</span>
+    <span class="n">batch_size</span><span class="o">=</span><span class="n">batch_size</span><span class="p">,</span>
+    <span class="n">validation_split</span><span class="o">=</span><span class="mf">0.2</span><span class="p">,</span>
+    <span class="n">subset</span><span class="o">=</span><span class="s1">'training'</span><span class="p">,</span>
+    <span class="n">seed</span><span class="o">=</span><span class="mi">42</span>
+<span class="p">)</span>
+
+<span class="n">val_ds</span> <span class="o">=</span> <span class="n">tf</span><span class="o">.</span><span class="n">keras</span><span class="o">.</span><span class="n">utils</span><span class="o">.</span><span class="n">image_dataset_from_directory</span><span class="p">(</span>
+    <span class="n">train_dir</span><span class="p">,</span>
+    <span class="n">color_mode</span><span class="o">=</span><span class="s1">'grayscale'</span><span class="p">,</span>
+    <span class="n">image_size</span><span class="o">=</span><span class="n">img_size</span><span class="p">,</span>
+    <span class="n">batch_size</span><span class="o">=</span><span class="n">batch_size</span><span class="p">,</span>
+    <span class="n">validation_split</span><span class="o">=</span><span class="mf">0.2</span><span class="p">,</span>
+    <span class="n">subset</span><span class="o">=</span><span class="s1">'validation'</span><span class="p">,</span>
+    <span class="n">seed</span><span class="o">=</span><span class="mi">42</span>
+<span class="p">)</span>
+
+<span class="n">test_ds</span> <span class="o">=</span> <span class="n">tf</span><span class="o">.</span><span class="n">keras</span><span class="o">.</span><span class="n">utils</span><span class="o">.</span><span class="n">image_dataset_from_directory</span><span class="p">(</span>
+    <span class="n">test_dir</span><span class="p">,</span>
+    <span class="n">color_mode</span><span class="o">=</span><span class="s1">'grayscale'</span><span class="p">,</span>
+    <span class="n">image_size</span><span class="o">=</span><span class="n">img_size</span><span class="p">,</span>
+    <span class="n">batch_size</span><span class="o">=</span><span class="n">batch_size</span><span class="p">,</span>
+    <span class="n">shuffle</span><span class="o">=</span><span class="kc">False</span>
+<span class="p">)</span>
+
+<span class="n">class_names</span> <span class="o">=</span> <span class="n">train_ds</span><span class="o">.</span><span class="n">class_names</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"Class names:"</span><span class="p">,</span> <span class="n">class_names</span><span class="p">)</span>
+
+<span class="n">AUTOTUNE</span> <span class="o">=</span> <span class="n">tf</span><span class="o">.</span><span class="n">data</span><span class="o">.</span><span class="n">AUTOTUNE</span>
+<span class="n">train_ds</span> <span class="o">=</span> <span class="n">train_ds</span><span class="o">.</span><span class="n">prefetch</span><span class="p">(</span><span class="n">buffer_size</span><span class="o">=</span><span class="n">AUTOTUNE</span><span class="p">)</span>
+<span class="n">val_ds</span> <span class="o">=</span> <span class="n">val_ds</span><span class="o">.</span><span class="n">prefetch</span><span class="p">(</span><span class="n">buffer_size</span><span class="o">=</span><span class="n">AUTOTUNE</span><span class="p">)</span>
+<span class="n">test_ds</span> <span class="o">=</span> <span class="n">test_ds</span><span class="o">.</span><span class="n">prefetch</span><span class="p">(</span><span class="n">buffer_size</span><span class="o">=</span><span class="n">AUTOTUNE</span><span class="p">)</span>
+</pre></div>
+</div>
+</div>
+</div>
+</div>
+<div class="jp-Cell-outputWrapper">
+<div class="jp-Collapser jp-OutputCollapser jp-Cell-outputCollapser">
+</div>
+<div class="jp-OutputArea jp-Cell-outputArea">
+<div class="jp-OutputArea-child">
+<div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
+<div class="jp-RenderedText jp-OutputArea-output" data-mime-type="text/plain" tabindex="0">
+<pre>GPUs: []
+Found 28709 files belonging to 7 classes.
+Using 22968 files for training.
+Found 28709 files belonging to 7 classes.
+Using 5741 files for validation.
+Found 7178 files belonging to 7 classes.
+Class names: ['angry', 'disgust', 'fear', 'happy', 'neutral', 'sad', 'surprise']
+</pre>
+</div>
+</div>
+</div>
+</div>
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=ea077768-c770-4b31-bfa3-9daddb480262">
+<div class="jp-Cell-inputWrapper" tabindex="0">
+<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
+</div>
+<div class="jp-InputArea jp-Cell-inputArea">
+<div class="jp-InputPrompt jp-InputArea-prompt">In [3]:</div>
+<div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
+<div class="cm-editor cm-s-jupyter">
+<div class="highlight hl-ipython3"><pre><span></span><span class="kn">from</span><span class="w"> </span><span class="nn">tensorflow.keras</span><span class="w"> </span><span class="kn">import</span> <span class="n">layers</span><span class="p">,</span> <span class="n">models</span>
+
+<span class="n">model_5layer</span> <span class="o">=</span> <span class="n">models</span><span class="o">.</span><span class="n">Sequential</span><span class="p">([</span>
+    <span class="n">layers</span><span class="o">.</span><span class="n">Input</span><span class="p">(</span><span class="n">shape</span><span class="o">=</span><span class="p">(</span><span class="mi">48</span><span class="p">,</span> <span class="mi">48</span><span class="p">,</span> <span class="mi">1</span><span class="p">)),</span>
+
+    <span class="n">layers</span><span class="o">.</span><span class="n">Conv2D</span><span class="p">(</span><span class="mi">128</span><span class="p">,</span> <span class="p">(</span><span class="mi">3</span><span class="p">,</span> <span class="mi">3</span><span class="p">),</span> <span class="n">activation</span><span class="o">=</span><span class="s1">'relu'</span><span class="p">,</span> <span class="n">padding</span><span class="o">=</span><span class="s1">'same'</span><span class="p">),</span>
+    <span class="n">layers</span><span class="o">.</span><span class="n">BatchNormalization</span><span class="p">(),</span>
+    <span class="n">layers</span><span class="o">.</span><span class="n">MaxPooling2D</span><span class="p">((</span><span class="mi">2</span><span class="p">,</span> <span class="mi">2</span><span class="p">)),</span>
+    <span class="n">layers</span><span class="o">.</span><span class="n">Dropout</span><span class="p">(</span><span class="mf">0.25</span><span class="p">),</span>
+
+    <span class="n">layers</span><span class="o">.</span><span class="n">Conv2D</span><span class="p">(</span><span class="mi">256</span><span class="p">,</span> <span class="p">(</span><span class="mi">3</span><span class="p">,</span> <span class="mi">3</span><span class="p">),</span> <span class="n">activation</span><span class="o">=</span><span class="s1">'relu'</span><span class="p">,</span> <span class="n">padding</span><span class="o">=</span><span class="s1">'same'</span><span class="p">),</span>
+    <span class="n">layers</span><span class="o">.</span><span class="n">BatchNormalization</span><span class="p">(),</span>
+    <span class="n">layers</span><span class="o">.</span><span class="n">MaxPooling2D</span><span class="p">((</span><span class="mi">2</span><span class="p">,</span> <span class="mi">2</span><span class="p">)),</span>
+    <span class="n">layers</span><span class="o">.</span><span class="n">Dropout</span><span class="p">(</span><span class="mf">0.25</span><span class="p">),</span>
+
+    <span class="n">layers</span><span class="o">.</span><span class="n">Conv2D</span><span class="p">(</span><span class="mi">512</span><span class="p">,</span> <span class="p">(</span><span class="mi">3</span><span class="p">,</span> <span class="mi">3</span><span class="p">),</span> <span class="n">activation</span><span class="o">=</span><span class="s1">'relu'</span><span class="p">,</span> <span class="n">padding</span><span class="o">=</span><span class="s1">'same'</span><span class="p">),</span>
+    <span class="n">layers</span><span class="o">.</span><span class="n">BatchNormalization</span><span class="p">(),</span>
+    <span class="n">layers</span><span class="o">.</span><span class="n">MaxPooling2D</span><span class="p">((</span><span class="mi">2</span><span class="p">,</span> <span class="mi">2</span><span class="p">)),</span>
+    <span class="n">layers</span><span class="o">.</span><span class="n">Dropout</span><span class="p">(</span><span class="mf">0.25</span><span class="p">),</span>
+
+    <span class="n">layers</span><span class="o">.</span><span class="n">Conv2D</span><span class="p">(</span><span class="mi">1024</span><span class="p">,</span> <span class="p">(</span><span class="mi">3</span><span class="p">,</span> <span class="mi">3</span><span class="p">),</span> <span class="n">activation</span><span class="o">=</span><span class="s1">'relu'</span><span class="p">,</span> <span class="n">padding</span><span class="o">=</span><span class="s1">'same'</span><span class="p">),</span>
+    <span class="n">layers</span><span class="o">.</span><span class="n">BatchNormalization</span><span class="p">(),</span>
+    <span class="n">layers</span><span class="o">.</span><span class="n">MaxPooling2D</span><span class="p">((</span><span class="mi">2</span><span class="p">,</span> <span class="mi">2</span><span class="p">)),</span>
+    <span class="n">layers</span><span class="o">.</span><span class="n">Dropout</span><span class="p">(</span><span class="mf">0.25</span><span class="p">),</span>
+
+    <span class="n">layers</span><span class="o">.</span><span class="n">Conv2D</span><span class="p">(</span><span class="mi">1024</span><span class="p">,</span> <span class="p">(</span><span class="mi">3</span><span class="p">,</span> <span class="mi">3</span><span class="p">),</span> <span class="n">activation</span><span class="o">=</span><span class="s1">'relu'</span><span class="p">,</span> <span class="n">padding</span><span class="o">=</span><span class="s1">'same'</span><span class="p">),</span>
+    <span class="n">layers</span><span class="o">.</span><span class="n">BatchNormalization</span><span class="p">(),</span>
+    <span class="n">layers</span><span class="o">.</span><span class="n">MaxPooling2D</span><span class="p">((</span><span class="mi">2</span><span class="p">,</span> <span class="mi">2</span><span class="p">)),</span>
+    <span class="n">layers</span><span class="o">.</span><span class="n">Dropout</span><span class="p">(</span><span class="mf">0.25</span><span class="p">),</span>
+
+    <span class="n">layers</span><span class="o">.</span><span class="n">Flatten</span><span class="p">(),</span>
+    <span class="n">layers</span><span class="o">.</span><span class="n">Dense</span><span class="p">(</span><span class="mi">512</span><span class="p">,</span> <span class="n">activation</span><span class="o">=</span><span class="s1">'relu'</span><span class="p">),</span>
+    <span class="n">layers</span><span class="o">.</span><span class="n">BatchNormalization</span><span class="p">(),</span>
+    <span class="n">layers</span><span class="o">.</span><span class="n">Dropout</span><span class="p">(</span><span class="mf">0.5</span><span class="p">),</span>
+    <span class="n">layers</span><span class="o">.</span><span class="n">Dense</span><span class="p">(</span><span class="mi">256</span><span class="p">,</span> <span class="n">activation</span><span class="o">=</span><span class="s1">'relu'</span><span class="p">),</span>
+    <span class="n">layers</span><span class="o">.</span><span class="n">BatchNormalization</span><span class="p">(),</span>
+    <span class="n">layers</span><span class="o">.</span><span class="n">Dropout</span><span class="p">(</span><span class="mf">0.5</span><span class="p">),</span>
+    <span class="n">layers</span><span class="o">.</span><span class="n">Dense</span><span class="p">(</span><span class="mi">7</span><span class="p">,</span> <span class="n">activation</span><span class="o">=</span><span class="s1">'softmax'</span><span class="p">)</span>
+<span class="p">])</span>
+
+<span class="n">model_5layer</span><span class="o">.</span><span class="n">compile</span><span class="p">(</span>
+    <span class="n">optimizer</span><span class="o">=</span><span class="n">tf</span><span class="o">.</span><span class="n">keras</span><span class="o">.</span><span class="n">optimizers</span><span class="o">.</span><span class="n">Adam</span><span class="p">(</span><span class="n">learning_rate</span><span class="o">=</span><span class="mf">0.001</span><span class="p">),</span>
+    <span class="n">loss</span><span class="o">=</span><span class="s1">'sparse_categorical_crossentropy'</span><span class="p">,</span>
+    <span class="n">metrics</span><span class="o">=</span><span class="p">[</span><span class="s1">'accuracy'</span><span class="p">]</span>
+<span class="p">)</span>
+
+<span class="n">model_5layer</span><span class="o">.</span><span class="n">summary</span><span class="p">()</span>
+</pre></div>
+</div>
+</div>
+</div>
+</div>
+<div class="jp-Cell-outputWrapper">
+<div class="jp-Collapser jp-OutputCollapser jp-Cell-outputCollapser">
+</div>
+<div class="jp-OutputArea jp-Cell-outputArea">
+<div class="jp-OutputArea-child">
+<div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
+<div class="jp-RenderedHTMLCommon jp-RenderedHTML jp-OutputArea-output" data-mime-type="text/html" tabindex="0">
+<pre><span>Model: "sequential"</span>
+</pre>
+</div>
+</div>
+<div class="jp-OutputArea-child">
+<div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
+<div class="jp-RenderedHTMLCommon jp-RenderedHTML jp-OutputArea-output" data-mime-type="text/html" tabindex="0">
+<pre>┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━┓
+┃<span> Layer (type)                         </span>┃<span> Output Shape                </span>┃<span>         Param # </span>┃
+┡━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━┩
+│ conv2d (<span>Conv2D</span>)                      │ (<span>None</span>, <span>48</span>, <span>48</span>, <span>128</span>)         │           <span>1,280</span> │
+├──────────────────────────────────────┼─────────────────────────────┼─────────────────┤
+│ batch_normalization                  │ (<span>None</span>, <span>48</span>, <span>48</span>, <span>128</span>)         │             <span>512</span> │
+│ (<span>BatchNormalization</span>)                 │                             │                 │
+├──────────────────────────────────────┼─────────────────────────────┼─────────────────┤
+│ max_pooling2d (<span>MaxPooling2D</span>)         │ (<span>None</span>, <span>24</span>, <span>24</span>, <span>128</span>)         │               <span>0</span> │
+├──────────────────────────────────────┼─────────────────────────────┼─────────────────┤
+│ dropout (<span>Dropout</span>)                    │ (<span>None</span>, <span>24</span>, <span>24</span>, <span>128</span>)         │               <span>0</span> │
+├──────────────────────────────────────┼─────────────────────────────┼─────────────────┤
+│ conv2d_1 (<span>Conv2D</span>)                    │ (<span>None</span>, <span>24</span>, <span>24</span>, <span>256</span>)         │         <span>295,168</span> │
+├──────────────────────────────────────┼─────────────────────────────┼─────────────────┤
+│ batch_normalization_1                │ (<span>None</span>, <span>24</span>, <span>24</span>, <span>256</span>)         │           <span>1,024</span> │
+│ (<span>BatchNormalization</span>)                 │                             │                 │
+├──────────────────────────────────────┼─────────────────────────────┼─────────────────┤
+│ max_pooling2d_1 (<span>MaxPooling2D</span>)       │ (<span>None</span>, <span>12</span>, <span>12</span>, <span>256</span>)         │               <span>0</span> │
+├──────────────────────────────────────┼─────────────────────────────┼─────────────────┤
+│ dropout_1 (<span>Dropout</span>)                  │ (<span>None</span>, <span>12</span>, <span>12</span>, <span>256</span>)         │               <span>0</span> │
+├──────────────────────────────────────┼─────────────────────────────┼─────────────────┤
+│ conv2d_2 (<span>Conv2D</span>)                    │ (<span>None</span>, <span>12</span>, <span>12</span>, <span>512</span>)         │       <span>1,180,160</span> │
+├──────────────────────────────────────┼─────────────────────────────┼─────────────────┤
+│ batch_normalization_2                │ (<span>None</span>, <span>12</span>, <span>12</span>, <span>512</span>)         │           <span>2,048</span> │
+│ (<span>BatchNormalization</span>)                 │                             │                 │
+├──────────────────────────────────────┼─────────────────────────────┼─────────────────┤
+│ max_pooling2d_2 (<span>MaxPooling2D</span>)       │ (<span>None</span>, <span>6</span>, <span>6</span>, <span>512</span>)           │               <span>0</span> │
+├──────────────────────────────────────┼─────────────────────────────┼─────────────────┤
+│ dropout_2 (<span>Dropout</span>)                  │ (<span>None</span>, <span>6</span>, <span>6</span>, <span>512</span>)           │               <span>0</span> │
+├──────────────────────────────────────┼─────────────────────────────┼─────────────────┤
+│ conv2d_3 (<span>Conv2D</span>)                    │ (<span>None</span>, <span>6</span>, <span>6</span>, <span>1024</span>)          │       <span>4,719,616</span> │
+├──────────────────────────────────────┼─────────────────────────────┼─────────────────┤
+│ batch_normalization_3                │ (<span>None</span>, <span>6</span>, <span>6</span>, <span>1024</span>)          │           <span>4,096</span> │
+│ (<span>BatchNormalization</span>)                 │                             │                 │
+├──────────────────────────────────────┼─────────────────────────────┼─────────────────┤
+│ max_pooling2d_3 (<span>MaxPooling2D</span>)       │ (<span>None</span>, <span>3</span>, <span>3</span>, <span>1024</span>)          │               <span>0</span> │
+├──────────────────────────────────────┼─────────────────────────────┼─────────────────┤
+│ dropout_3 (<span>Dropout</span>)                  │ (<span>None</span>, <span>3</span>, <span>3</span>, <span>1024</span>)          │               <span>0</span> │
+├──────────────────────────────────────┼─────────────────────────────┼─────────────────┤
+│ conv2d_4 (<span>Conv2D</span>)                    │ (<span>None</span>, <span>3</span>, <span>3</span>, <span>1024</span>)          │       <span>9,438,208</span> │
+├──────────────────────────────────────┼─────────────────────────────┼─────────────────┤
+│ batch_normalization_4                │ (<span>None</span>, <span>3</span>, <span>3</span>, <span>1024</span>)          │           <span>4,096</span> │
+│ (<span>BatchNormalization</span>)                 │                             │                 │
+├──────────────────────────────────────┼─────────────────────────────┼─────────────────┤
+│ max_pooling2d_4 (<span>MaxPooling2D</span>)       │ (<span>None</span>, <span>1</span>, <span>1</span>, <span>1024</span>)          │               <span>0</span> │
+├──────────────────────────────────────┼─────────────────────────────┼─────────────────┤
+│ dropout_4 (<span>Dropout</span>)                  │ (<span>None</span>, <span>1</span>, <span>1</span>, <span>1024</span>)          │               <span>0</span> │
+├──────────────────────────────────────┼─────────────────────────────┼─────────────────┤
+│ flatten (<span>Flatten</span>)                    │ (<span>None</span>, <span>1024</span>)                │               <span>0</span> │
+├──────────────────────────────────────┼─────────────────────────────┼─────────────────┤
+│ dense (<span>Dense</span>)                        │ (<span>None</span>, <span>512</span>)                 │         <span>524,800</span> │
+├──────────────────────────────────────┼─────────────────────────────┼─────────────────┤
+│ batch_normalization_5                │ (<span>None</span>, <span>512</span>)                 │           <span>2,048</span> │
+│ (<span>BatchNormalization</span>)                 │                             │                 │
+├──────────────────────────────────────┼─────────────────────────────┼─────────────────┤
+│ dropout_5 (<span>Dropout</span>)                  │ (<span>None</span>, <span>512</span>)                 │               <span>0</span> │
+├──────────────────────────────────────┼─────────────────────────────┼─────────────────┤
+│ dense_1 (<span>Dense</span>)                      │ (<span>None</span>, <span>256</span>)                 │         <span>131,328</span> │
+├──────────────────────────────────────┼─────────────────────────────┼─────────────────┤
+│ batch_normalization_6                │ (<span>None</span>, <span>256</span>)                 │           <span>1,024</span> │
+│ (<span>BatchNormalization</span>)                 │                             │                 │
+├──────────────────────────────────────┼─────────────────────────────┼─────────────────┤
+│ dropout_6 (<span>Dropout</span>)                  │ (<span>None</span>, <span>256</span>)                 │               <span>0</span> │
+├──────────────────────────────────────┼─────────────────────────────┼─────────────────┤
+│ dense_2 (<span>Dense</span>)                      │ (<span>None</span>, <span>7</span>)                   │           <span>1,799</span> │
+└──────────────────────────────────────┴─────────────────────────────┴─────────────────┘
+</pre>
+</div>
+</div>
+<div class="jp-OutputArea-child">
+<div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
+<div class="jp-RenderedHTMLCommon jp-RenderedHTML jp-OutputArea-output" data-mime-type="text/html" tabindex="0">
+<pre><span> Total params: </span><span>16,307,207</span> (62.21 MB)
+</pre>
+</div>
+</div>
+<div class="jp-OutputArea-child">
+<div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
+<div class="jp-RenderedHTMLCommon jp-RenderedHTML jp-OutputArea-output" data-mime-type="text/html" tabindex="0">
+<pre><span> Trainable params: </span><span>16,299,783</span> (62.18 MB)
+</pre>
+</div>
+</div>
+<div class="jp-OutputArea-child">
+<div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
+<div class="jp-RenderedHTMLCommon jp-RenderedHTML jp-OutputArea-output" data-mime-type="text/html" tabindex="0">
+<pre><span> Non-trainable params: </span><span>7,424</span> (29.00 KB)
+</pre>
+</div>
+</div>
+</div>
+</div>
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=42274e96-f3ef-4062-9fc3-dcb59bc50cf5">
+<div class="jp-Cell-inputWrapper" tabindex="0">
+<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
+</div>
+<div class="jp-InputArea jp-Cell-inputArea">
+<div class="jp-InputPrompt jp-InputArea-prompt">In [6]:</div>
+<div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
+<div class="cm-editor cm-s-jupyter">
+<div class="highlight hl-ipython3"><pre><span></span><span class="kn">import</span><span class="w"> </span><span class="nn">os</span><span class="o">,</span><span class="w"> </span><span class="nn">time</span>
+<span class="kn">import</span><span class="w"> </span><span class="nn">kagglehub</span>
+<span class="kn">import</span><span class="w"> </span><span class="nn">tensorflow</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">tf</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">tensorflow.keras</span><span class="w"> </span><span class="kn">import</span> <span class="n">layers</span><span class="p">,</span> <span class="n">models</span>
+
+<span class="n">path</span> <span class="o">=</span> <span class="n">kagglehub</span><span class="o">.</span><span class="n">dataset_download</span><span class="p">(</span><span class="s2">"msambare/fer2013"</span><span class="p">)</span>
+<span class="n">common</span> <span class="o">=</span> <span class="nb">dict</span><span class="p">(</span><span class="n">color_mode</span><span class="o">=</span><span class="s1">'grayscale'</span><span class="p">,</span> <span class="n">image_size</span><span class="o">=</span><span class="p">(</span><span class="mi">48</span><span class="p">,</span> <span class="mi">48</span><span class="p">),</span> <span class="n">batch_size</span><span class="o">=</span><span class="mi">64</span><span class="p">)</span>
+<span class="n">train_ds</span> <span class="o">=</span> <span class="n">tf</span><span class="o">.</span><span class="n">keras</span><span class="o">.</span><span class="n">utils</span><span class="o">.</span><span class="n">image_dataset_from_directory</span><span class="p">(</span>
+    <span class="n">os</span><span class="o">.</span><span class="n">path</span><span class="o">.</span><span class="n">join</span><span class="p">(</span><span class="n">path</span><span class="p">,</span> <span class="s1">'train'</span><span class="p">),</span> <span class="n">validation_split</span><span class="o">=</span><span class="mf">0.2</span><span class="p">,</span> <span class="n">subset</span><span class="o">=</span><span class="s1">'training'</span><span class="p">,</span> <span class="n">seed</span><span class="o">=</span><span class="mi">42</span><span class="p">,</span> <span class="o">**</span><span class="n">common</span><span class="p">)</span>
+<span class="n">val_ds</span> <span class="o">=</span> <span class="n">tf</span><span class="o">.</span><span class="n">keras</span><span class="o">.</span><span class="n">utils</span><span class="o">.</span><span class="n">image_dataset_from_directory</span><span class="p">(</span>
+    <span class="n">os</span><span class="o">.</span><span class="n">path</span><span class="o">.</span><span class="n">join</span><span class="p">(</span><span class="n">path</span><span class="p">,</span> <span class="s1">'train'</span><span class="p">),</span> <span class="n">validation_split</span><span class="o">=</span><span class="mf">0.2</span><span class="p">,</span> <span class="n">subset</span><span class="o">=</span><span class="s1">'validation'</span><span class="p">,</span> <span class="n">seed</span><span class="o">=</span><span class="mi">42</span><span class="p">,</span> <span class="o">**</span><span class="n">common</span><span class="p">)</span>
+<span class="n">test_ds</span> <span class="o">=</span> <span class="n">tf</span><span class="o">.</span><span class="n">keras</span><span class="o">.</span><span class="n">utils</span><span class="o">.</span><span class="n">image_dataset_from_directory</span><span class="p">(</span>
+    <span class="n">os</span><span class="o">.</span><span class="n">path</span><span class="o">.</span><span class="n">join</span><span class="p">(</span><span class="n">path</span><span class="p">,</span> <span class="s1">'test'</span><span class="p">),</span> <span class="n">shuffle</span><span class="o">=</span><span class="kc">False</span><span class="p">,</span> <span class="o">**</span><span class="n">common</span><span class="p">)</span>
+
+<span class="n">train_ds</span> <span class="o">=</span> <span class="n">train_ds</span><span class="o">.</span><span class="n">unbatch</span><span class="p">()</span><span class="o">.</span><span class="n">cache</span><span class="p">()</span><span class="o">.</span><span class="n">shuffle</span><span class="p">(</span><span class="mi">25000</span><span class="p">)</span><span class="o">.</span><span class="n">batch</span><span class="p">(</span><span class="mi">64</span><span class="p">)</span><span class="o">.</span><span class="n">prefetch</span><span class="p">(</span><span class="n">tf</span><span class="o">.</span><span class="n">data</span><span class="o">.</span><span class="n">AUTOTUNE</span><span class="p">)</span>
+<span class="n">val_ds</span> <span class="o">=</span> <span class="n">val_ds</span><span class="o">.</span><span class="n">cache</span><span class="p">()</span>
+
+<span class="n">model</span> <span class="o">=</span> <span class="n">models</span><span class="o">.</span><span class="n">Sequential</span><span class="p">([</span>
+    <span class="n">layers</span><span class="o">.</span><span class="n">Input</span><span class="p">(</span><span class="n">shape</span><span class="o">=</span><span class="p">(</span><span class="mi">48</span><span class="p">,</span> <span class="mi">48</span><span class="p">,</span> <span class="mi">1</span><span class="p">)),</span>
+    <span class="n">layers</span><span class="o">.</span><span class="n">Rescaling</span><span class="p">(</span><span class="mf">1.</span><span class="o">/</span><span class="mi">255</span><span class="p">),</span>
+    <span class="n">layers</span><span class="o">.</span><span class="n">RandomFlip</span><span class="p">(</span><span class="s1">'horizontal'</span><span class="p">),</span>
+    <span class="n">layers</span><span class="o">.</span><span class="n">RandomTranslation</span><span class="p">(</span><span class="mf">0.1</span><span class="p">,</span> <span class="mf">0.1</span><span class="p">),</span>
+<span class="p">])</span>
+<span class="k">for</span> <span class="n">f</span> <span class="ow">in</span> <span class="p">[</span><span class="mi">32</span><span class="p">,</span> <span class="mi">64</span><span class="p">,</span> <span class="mi">128</span><span class="p">]:</span>
+    <span class="k">for</span> <span class="n">_</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="mi">2</span><span class="p">):</span>
+        <span class="n">model</span><span class="o">.</span><span class="n">add</span><span class="p">(</span><span class="n">layers</span><span class="o">.</span><span class="n">Conv2D</span><span class="p">(</span><span class="n">f</span><span class="p">,</span> <span class="mi">3</span><span class="p">,</span> <span class="n">activation</span><span class="o">=</span><span class="s1">'relu'</span><span class="p">,</span> <span class="n">padding</span><span class="o">=</span><span class="s1">'same'</span><span class="p">))</span>
+        <span class="n">model</span><span class="o">.</span><span class="n">add</span><span class="p">(</span><span class="n">layers</span><span class="o">.</span><span class="n">BatchNormalization</span><span class="p">())</span>
+    <span class="n">model</span><span class="o">.</span><span class="n">add</span><span class="p">(</span><span class="n">layers</span><span class="o">.</span><span class="n">MaxPooling2D</span><span class="p">())</span>
+    <span class="n">model</span><span class="o">.</span><span class="n">add</span><span class="p">(</span><span class="n">layers</span><span class="o">.</span><span class="n">Dropout</span><span class="p">(</span><span class="mf">0.25</span><span class="p">))</span>
+<span class="n">model</span><span class="o">.</span><span class="n">add</span><span class="p">(</span><span class="n">layers</span><span class="o">.</span><span class="n">Flatten</span><span class="p">())</span>
+<span class="n">model</span><span class="o">.</span><span class="n">add</span><span class="p">(</span><span class="n">layers</span><span class="o">.</span><span class="n">Dense</span><span class="p">(</span><span class="mi">256</span><span class="p">,</span> <span class="n">activation</span><span class="o">=</span><span class="s1">'relu'</span><span class="p">))</span>
+<span class="n">model</span><span class="o">.</span><span class="n">add</span><span class="p">(</span><span class="n">layers</span><span class="o">.</span><span class="n">Dropout</span><span class="p">(</span><span class="mf">0.5</span><span class="p">))</span>
+<span class="n">model</span><span class="o">.</span><span class="n">add</span><span class="p">(</span><span class="n">layers</span><span class="o">.</span><span class="n">Dense</span><span class="p">(</span><span class="mi">7</span><span class="p">,</span> <span class="n">activation</span><span class="o">=</span><span class="s1">'softmax'</span><span class="p">))</span>
+
+<span class="n">model</span><span class="o">.</span><span class="n">compile</span><span class="p">(</span><span class="n">optimizer</span><span class="o">=</span><span class="s1">'adam'</span><span class="p">,</span> <span class="n">loss</span><span class="o">=</span><span class="s1">'sparse_categorical_crossentropy'</span><span class="p">,</span> <span class="n">metrics</span><span class="o">=</span><span class="p">[</span><span class="s1">'accuracy'</span><span class="p">])</span>
+
+<span class="n">start</span> <span class="o">=</span> <span class="n">time</span><span class="o">.</span><span class="n">time</span><span class="p">()</span>
+<span class="k">def</span><span class="w"> </span><span class="nf">check_time</span><span class="p">(</span><span class="n">epoch</span><span class="p">,</span> <span class="n">logs</span><span class="p">):</span>
+    <span class="k">if</span> <span class="n">time</span><span class="o">.</span><span class="n">time</span><span class="p">()</span> <span class="o">-</span> <span class="n">start</span> <span class="o">&gt;</span> <span class="mi">100</span> <span class="o">*</span> <span class="mi">60</span><span class="p">:</span>
+        <span class="n">model</span><span class="o">.</span><span class="n">stop_training</span> <span class="o">=</span> <span class="kc">True</span>
+
+<span class="n">callbacks</span> <span class="o">=</span> <span class="p">[</span>
+    <span class="n">tf</span><span class="o">.</span><span class="n">keras</span><span class="o">.</span><span class="n">callbacks</span><span class="o">.</span><span class="n">ModelCheckpoint</span><span class="p">(</span>
+        <span class="s1">'model_new.keras'</span><span class="p">,</span> <span class="n">monitor</span><span class="o">=</span><span class="s1">'val_accuracy'</span><span class="p">,</span> <span class="n">save_best_only</span><span class="o">=</span><span class="kc">True</span><span class="p">),</span>
+    <span class="n">tf</span><span class="o">.</span><span class="n">keras</span><span class="o">.</span><span class="n">callbacks</span><span class="o">.</span><span class="n">ReduceLROnPlateau</span><span class="p">(</span><span class="n">monitor</span><span class="o">=</span><span class="s1">'val_loss'</span><span class="p">,</span> <span class="n">factor</span><span class="o">=</span><span class="mf">0.5</span><span class="p">,</span> <span class="n">patience</span><span class="o">=</span><span class="mi">3</span><span class="p">),</span>
+    <span class="n">tf</span><span class="o">.</span><span class="n">keras</span><span class="o">.</span><span class="n">callbacks</span><span class="o">.</span><span class="n">LambdaCallback</span><span class="p">(</span><span class="n">on_epoch_end</span><span class="o">=</span><span class="n">check_time</span><span class="p">),</span>
+<span class="p">]</span>
+
+<span class="n">model</span><span class="o">.</span><span class="n">fit</span><span class="p">(</span><span class="n">train_ds</span><span class="p">,</span> <span class="n">validation_data</span><span class="o">=</span><span class="n">val_ds</span><span class="p">,</span> <span class="n">epochs</span><span class="o">=</span><span class="mi">40</span><span class="p">,</span> <span class="n">callbacks</span><span class="o">=</span><span class="n">callbacks</span><span class="p">)</span>
+
+<span class="n">best</span> <span class="o">=</span> <span class="n">tf</span><span class="o">.</span><span class="n">keras</span><span class="o">.</span><span class="n">models</span><span class="o">.</span><span class="n">load_model</span><span class="p">(</span><span class="s1">'model_new.keras'</span><span class="p">)</span>
+<span class="n">_</span><span class="p">,</span> <span class="n">acc</span> <span class="o">=</span> <span class="n">best</span><span class="o">.</span><span class="n">evaluate</span><span class="p">(</span><span class="n">test_ds</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"Test accuracy: </span><span class="si">{</span><span class="n">acc</span><span class="o">*</span><span class="mi">100</span><span class="si">:</span><span class="s2">.2f</span><span class="si">}</span><span class="s2">%"</span><span class="p">)</span>
+</pre></div>
+</div>
+</div>
+</div>
+</div>
+<div class="jp-Cell-outputWrapper">
+<div class="jp-Collapser jp-OutputCollapser jp-Cell-outputCollapser">
+</div>
+<div class="jp-OutputArea jp-Cell-outputArea">
+<div class="jp-OutputArea-child">
+<div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
+<div class="jp-RenderedText jp-OutputArea-output" data-mime-type="text/plain" tabindex="0">
+<pre>Found 28709 files belonging to 7 classes.
+Using 22968 files for training.
+Found 28709 files belonging to 7 classes.
+Using 5741 files for validation.
+Found 7178 files belonging to 7 classes.
+Epoch 1/40
+</pre>
+</div>
+</div>
+<div class="jp-OutputArea-child">
+<div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
+<div class="jp-RenderedText jp-OutputArea-output" data-mime-type="application/vnd.jupyter.stderr" tabindex="0">
+<pre>C:\Users\lolin\anaconda3\envs\KongpakJP1\Lib\site-packages\keras\src\trainers\epoch_iterator.py:74: UserWarning: `shuffle=True` was passed, but will be ignored since the data `x` was provided as a tf.data.Dataset. The Dataset is expected to already be shuffled (via `.shuffle(buffer_size)`).
+  self.data_adapter = data_adapters.get_data_adapter(
+</pre>
+</div>
+</div>
+<div class="jp-OutputArea-child">
+<div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
+<div class="jp-RenderedText jp-OutputArea-output" data-mime-type="text/plain" tabindex="0">
+<pre><span class="ansi-bold">359/359</span> <span class="ansi-green-fg">━━━━━━━━━━━━━━━━━━━━</span> <span class="ansi-bold">279s</span> 731ms/step - accuracy: 0.2545 - loss: 1.8897 - val_accuracy: 0.2122 - val_loss: 1.8066 - learning_rate: 0.0010
+Epoch 2/40
+<span class="ansi-bold">359/359</span> <span class="ansi-green-fg">━━━━━━━━━━━━━━━━━━━━</span> <span class="ansi-bold">291s</span> 810ms/step - accuracy: 0.3028 - loss: 1.7110 - val_accuracy: 0.3931 - val_loss: 1.5635 - learning_rate: 0.0010
+Epoch 3/40
+<span class="ansi-bold">359/359</span> <span class="ansi-green-fg">━━━━━━━━━━━━━━━━━━━━</span> <span class="ansi-bold">332s</span> 840ms/step - accuracy: 0.3566 - loss: 1.6158 - val_accuracy: 0.4423 - val_loss: 1.4329 - learning_rate: 0.0010
+Epoch 4/40
+<span class="ansi-bold">359/359</span> <span class="ansi-green-fg">━━━━━━━━━━━━━━━━━━━━</span> <span class="ansi-bold">317s</span> 880ms/step - accuracy: 0.3917 - loss: 1.5360 - val_accuracy: 0.4625 - val_loss: 1.3788 - learning_rate: 0.0010
+Epoch 5/40
+<span class="ansi-bold">359/359</span> <span class="ansi-green-fg">━━━━━━━━━━━━━━━━━━━━</span> <span class="ansi-bold">280s</span> 781ms/step - accuracy: 0.4224 - loss: 1.4808 - val_accuracy: 0.4762 - val_loss: 1.3444 - learning_rate: 0.0010
+Epoch 6/40
+<span class="ansi-bold">359/359</span> <span class="ansi-green-fg">━━━━━━━━━━━━━━━━━━━━</span> <span class="ansi-bold">281s</span> 782ms/step - accuracy: 0.4356 - loss: 1.4469 - val_accuracy: 0.4907 - val_loss: 1.3364 - learning_rate: 0.0010
+Epoch 7/40
+<span class="ansi-bold">359/359</span> <span class="ansi-green-fg">━━━━━━━━━━━━━━━━━━━━</span> <span class="ansi-bold">312s</span> 871ms/step - accuracy: 0.4461 - loss: 1.4197 - val_accuracy: 0.5025 - val_loss: 1.2841 - learning_rate: 0.0010
+Epoch 8/40
+<span class="ansi-bold">359/359</span> <span class="ansi-green-fg">━━━━━━━━━━━━━━━━━━━━</span> <span class="ansi-bold">334s</span> 928ms/step - accuracy: 0.4595 - loss: 1.3957 - val_accuracy: 0.5065 - val_loss: 1.2924 - learning_rate: 0.0010
+Epoch 9/40
+<span class="ansi-bold">359/359</span> <span class="ansi-green-fg">━━━━━━━━━━━━━━━━━━━━</span> <span class="ansi-bold">300s</span> 836ms/step - accuracy: 0.4633 - loss: 1.3841 - val_accuracy: 0.5008 - val_loss: 1.3106 - learning_rate: 0.0010
+Epoch 10/40
+<span class="ansi-bold">359/359</span> <span class="ansi-green-fg">━━━━━━━━━━━━━━━━━━━━</span> <span class="ansi-bold">340s</span> 948ms/step - accuracy: 0.4755 - loss: 1.3533 - val_accuracy: 0.5067 - val_loss: 1.2968 - learning_rate: 0.0010
+Epoch 11/40
+<span class="ansi-bold">359/359</span> <span class="ansi-green-fg">━━━━━━━━━━━━━━━━━━━━</span> <span class="ansi-bold">289s</span> 806ms/step - accuracy: 0.4993 - loss: 1.3000 - val_accuracy: 0.5389 - val_loss: 1.2083 - learning_rate: 5.0000e-04
+Epoch 12/40
+<span class="ansi-bold">359/359</span> <span class="ansi-green-fg">━━━━━━━━━━━━━━━━━━━━</span> <span class="ansi-bold">327s</span> 911ms/step - accuracy: 0.5170 - loss: 1.2671 - val_accuracy: 0.5658 - val_loss: 1.1341 - learning_rate: 5.0000e-04
+Epoch 13/40
+<span class="ansi-bold">359/359</span> <span class="ansi-green-fg">━━━━━━━━━━━━━━━━━━━━</span> <span class="ansi-bold">296s</span> 824ms/step - accuracy: 0.5271 - loss: 1.2443 - val_accuracy: 0.5644 - val_loss: 1.1422 - learning_rate: 5.0000e-04
+Epoch 14/40
+<span class="ansi-bold">359/359</span> <span class="ansi-green-fg">━━━━━━━━━━━━━━━━━━━━</span> <span class="ansi-bold">312s</span> 868ms/step - accuracy: 0.5446 - loss: 1.2067 - val_accuracy: 0.5830 - val_loss: 1.1058 - learning_rate: 5.0000e-04
+Epoch 16/40
+<span class="ansi-bold">359/359</span> <span class="ansi-green-fg">━━━━━━━━━━━━━━━━━━━━</span> <span class="ansi-bold">300s</span> 836ms/step - accuracy: 0.5511 - loss: 1.1913 - val_accuracy: 0.5905 - val_loss: 1.0913 - learning_rate: 5.0000e-04
+Epoch 17/40
+<span class="ansi-bold">359/359</span> <span class="ansi-green-fg">━━━━━━━━━━━━━━━━━━━━</span> <span class="ansi-bold">309s</span> 862ms/step - accuracy: 0.5608 - loss: 1.1711 - val_accuracy: 0.5837 - val_loss: 1.0997 - learning_rate: 5.0000e-04
+Epoch 18/40
+<span class="ansi-bold">359/359</span> <span class="ansi-green-fg">━━━━━━━━━━━━━━━━━━━━</span> <span class="ansi-bold">309s</span> 861ms/step - accuracy: 0.5669 - loss: 1.1605 - val_accuracy: 0.5912 - val_loss: 1.0846 - learning_rate: 5.0000e-04
+Epoch 19/40
+<span class="ansi-bold">359/359</span> <span class="ansi-green-fg">━━━━━━━━━━━━━━━━━━━━</span> <span class="ansi-bold">316s</span> 880ms/step - accuracy: 0.5702 - loss: 1.1407 - val_accuracy: 0.5950 - val_loss: 1.0755 - learning_rate: 5.0000e-04
+Epoch 20/40
+<span class="ansi-bold">359/359</span> <span class="ansi-green-fg">━━━━━━━━━━━━━━━━━━━━</span> <span class="ansi-bold">311s</span> 867ms/step - accuracy: 0.5772 - loss: 1.1301 - val_accuracy: 0.5799 - val_loss: 1.0979 - learning_rate: 5.0000e-04
+<span class="ansi-bold">113/113</span> <span class="ansi-green-fg">━━━━━━━━━━━━━━━━━━━━</span> <span class="ansi-bold">27s</span> 221ms/step - accuracy: 0.5963 - loss: 1.0680
+Test accuracy: 59.63%
+</pre>
+</div>
+</div>
+</div>
+</div>
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=d88ac519-a3e4-4125-8c74-11173e9dab4a">
+<div class="jp-Cell-inputWrapper" tabindex="0">
+<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
+</div>
+<div class="jp-InputArea jp-Cell-inputArea">
+<div class="jp-InputPrompt jp-InputArea-prompt">In [7]:</div>
+<div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
+<div class="cm-editor cm-s-jupyter">
+<div class="highlight hl-ipython3"><pre><span></span><span class="n">start</span> <span class="o">=</span> <span class="n">time</span><span class="o">.</span><span class="n">time</span><span class="p">()</span>
+
+<span class="n">callbacks</span> <span class="o">=</span> <span class="p">[</span>
+    <span class="n">tf</span><span class="o">.</span><span class="n">keras</span><span class="o">.</span><span class="n">callbacks</span><span class="o">.</span><span class="n">ModelCheckpoint</span><span class="p">(</span>
+        <span class="s1">'model_new.keras'</span><span class="p">,</span> <span class="n">monitor</span><span class="o">=</span><span class="s1">'val_accuracy'</span><span class="p">,</span> <span class="n">save_best_only</span><span class="o">=</span><span class="kc">True</span><span class="p">,</span>
+        <span class="n">initial_value_threshold</span><span class="o">=</span><span class="mf">0.5950</span><span class="p">),</span>  <span class="c1"># บันทึกทับเมื่อดีกว่าเดิมเท่านั้น</span>
+    <span class="n">tf</span><span class="o">.</span><span class="n">keras</span><span class="o">.</span><span class="n">callbacks</span><span class="o">.</span><span class="n">ReduceLROnPlateau</span><span class="p">(</span><span class="n">monitor</span><span class="o">=</span><span class="s1">'val_loss'</span><span class="p">,</span> <span class="n">factor</span><span class="o">=</span><span class="mf">0.5</span><span class="p">,</span> <span class="n">patience</span><span class="o">=</span><span class="mi">3</span><span class="p">),</span>
+    <span class="n">tf</span><span class="o">.</span><span class="n">keras</span><span class="o">.</span><span class="n">callbacks</span><span class="o">.</span><span class="n">LambdaCallback</span><span class="p">(</span><span class="n">on_epoch_end</span><span class="o">=</span><span class="n">check_time</span><span class="p">),</span>
+<span class="p">]</span>
+
+<span class="n">model</span><span class="o">.</span><span class="n">fit</span><span class="p">(</span><span class="n">train_ds</span><span class="p">,</span> <span class="n">validation_data</span><span class="o">=</span><span class="n">val_ds</span><span class="p">,</span>
+          <span class="n">initial_epoch</span><span class="o">=</span><span class="mi">20</span><span class="p">,</span> <span class="n">epochs</span><span class="o">=</span><span class="mi">40</span><span class="p">,</span> <span class="n">callbacks</span><span class="o">=</span><span class="n">callbacks</span><span class="p">)</span>
+
+<span class="n">best</span> <span class="o">=</span> <span class="n">tf</span><span class="o">.</span><span class="n">keras</span><span class="o">.</span><span class="n">models</span><span class="o">.</span><span class="n">load_model</span><span class="p">(</span><span class="s1">'model_new.keras'</span><span class="p">)</span>
+<span class="n">_</span><span class="p">,</span> <span class="n">acc</span> <span class="o">=</span> <span class="n">best</span><span class="o">.</span><span class="n">evaluate</span><span class="p">(</span><span class="n">test_ds</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"Test accuracy: </span><span class="si">{</span><span class="n">acc</span><span class="o">*</span><span class="mi">100</span><span class="si">:</span><span class="s2">.2f</span><span class="si">}</span><span class="s2">%"</span><span class="p">)</span>
+</pre></div>
+</div>
+</div>
+</div>
+</div>
+<div class="jp-Cell-outputWrapper">
+<div class="jp-Collapser jp-OutputCollapser jp-Cell-outputCollapser">
+</div>
+<div class="jp-OutputArea jp-Cell-outputArea">
+<div class="jp-OutputArea-child">
+<div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
+<div class="jp-RenderedText jp-OutputArea-output" data-mime-type="text/plain" tabindex="0">
+<pre>Epoch 21/40
+<span class="ansi-bold">359/359</span> <span class="ansi-green-fg">━━━━━━━━━━━━━━━━━━━━</span> <span class="ansi-bold">296s</span> 825ms/step - accuracy: 0.5788 - loss: 1.1291 - val_accuracy: 0.5872 - val_loss: 1.0778 - learning_rate: 5.0000e-04
+Epoch 22/40
+<span class="ansi-bold">359/359</span> <span class="ansi-green-fg">━━━━━━━━━━━━━━━━━━━━</span> <span class="ansi-bold">326s</span> 837ms/step - accuracy: 0.5856 - loss: 1.1168 - val_accuracy: 0.6013 - val_loss: 1.0605 - learning_rate: 5.0000e-04
+Epoch 23/40
+<span class="ansi-bold">359/359</span> <span class="ansi-green-fg">━━━━━━━━━━━━━━━━━━━━</span> <span class="ansi-bold">302s</span> 842ms/step - accuracy: 0.5919 - loss: 1.1062 - val_accuracy: 0.5995 - val_loss: 1.0533 - learning_rate: 5.0000e-04
+Epoch 24/40
+<span class="ansi-bold">359/359</span> <span class="ansi-green-fg">━━━━━━━━━━━━━━━━━━━━</span> <span class="ansi-bold">309s</span> 860ms/step - accuracy: 0.5910 - loss: 1.1000 - val_accuracy: 0.6036 - val_loss: 1.0484 - learning_rate: 5.0000e-04
+Epoch 25/40
+<span class="ansi-bold">359/359</span> <span class="ansi-green-fg">━━━━━━━━━━━━━━━━━━━━</span> <span class="ansi-bold">300s</span> 835ms/step - accuracy: 0.5926 - loss: 1.0880 - val_accuracy: 0.6081 - val_loss: 1.0365 - learning_rate: 5.0000e-04
+Epoch 26/40
+<span class="ansi-bold">359/359</span> <span class="ansi-green-fg">━━━━━━━━━━━━━━━━━━━━</span> <span class="ansi-bold">307s</span> 856ms/step - accuracy: 0.5989 - loss: 1.0795 - val_accuracy: 0.6062 - val_loss: 1.0471 - learning_rate: 5.0000e-04
+Epoch 27/40
+<span class="ansi-bold">359/359</span> <span class="ansi-green-fg">━━━━━━━━━━━━━━━━━━━━</span> <span class="ansi-bold">301s</span> 837ms/step - accuracy: 0.6056 - loss: 1.0624 - val_accuracy: 0.5955 - val_loss: 1.0688 - learning_rate: 5.0000e-04
+Epoch 28/40
+<span class="ansi-bold">359/359</span> <span class="ansi-green-fg">━━━━━━━━━━━━━━━━━━━━</span> <span class="ansi-bold">312s</span> 869ms/step - accuracy: 0.6018 - loss: 1.0608 - val_accuracy: 0.6079 - val_loss: 1.0406 - learning_rate: 5.0000e-04
+Epoch 29/40
+<span class="ansi-bold">359/359</span> <span class="ansi-green-fg">━━━━━━━━━━━━━━━━━━━━</span> <span class="ansi-bold">317s</span> 884ms/step - accuracy: 0.6149 - loss: 1.0326 - val_accuracy: 0.6157 - val_loss: 1.0243 - learning_rate: 2.5000e-04
+Epoch 30/40
+<span class="ansi-bold">359/359</span> <span class="ansi-green-fg">━━━━━━━━━━━━━━━━━━━━</span> <span class="ansi-bold">318s</span> 886ms/step - accuracy: 0.6200 - loss: 1.0177 - val_accuracy: 0.6222 - val_loss: 1.0119 - learning_rate: 2.5000e-04
+Epoch 31/40
+<span class="ansi-bold">359/359</span> <span class="ansi-green-fg">━━━━━━━━━━━━━━━━━━━━</span> <span class="ansi-bold">318s</span> 876ms/step - accuracy: 0.6191 - loss: 1.0148 - val_accuracy: 0.6173 - val_loss: 1.0097 - learning_rate: 2.5000e-04
+Epoch 32/40
+<span class="ansi-bold">359/359</span> <span class="ansi-green-fg">━━━━━━━━━━━━━━━━━━━━</span> <span class="ansi-bold">316s</span> 881ms/step - accuracy: 0.6266 - loss: 1.0035 - val_accuracy: 0.6234 - val_loss: 0.9963 - learning_rate: 2.5000e-04
+Epoch 33/40
+<span class="ansi-bold">359/359</span> <span class="ansi-green-fg">━━━━━━━━━━━━━━━━━━━━</span> <span class="ansi-bold">317s</span> 883ms/step - accuracy: 0.6267 - loss: 1.0013 - val_accuracy: 0.6171 - val_loss: 1.0022 - learning_rate: 2.5000e-04
+Epoch 34/40
+<span class="ansi-bold">359/359</span> <span class="ansi-green-fg">━━━━━━━━━━━━━━━━━━━━</span> <span class="ansi-bold">316s</span> 879ms/step - accuracy: 0.6269 - loss: 0.9938 - val_accuracy: 0.6264 - val_loss: 1.0087 - learning_rate: 2.5000e-04
+Epoch 35/40
+<span class="ansi-bold">359/359</span> <span class="ansi-green-fg">━━━━━━━━━━━━━━━━━━━━</span> <span class="ansi-bold">322s</span> 879ms/step - accuracy: 0.6313 - loss: 0.9836 - val_accuracy: 0.6307 - val_loss: 0.9966 - learning_rate: 2.5000e-04
+Epoch 36/40
+<span class="ansi-bold">359/359</span> <span class="ansi-green-fg">━━━━━━━━━━━━━━━━━━━━</span> <span class="ansi-bold">322s</span> 896ms/step - accuracy: 0.6392 - loss: 0.9729 - val_accuracy: 0.6260 - val_loss: 0.9902 - learning_rate: 1.2500e-04
+Epoch 37/40
+<span class="ansi-bold">359/359</span> <span class="ansi-green-fg">━━━━━━━━━━━━━━━━━━━━</span> <span class="ansi-bold">320s</span> 893ms/step - accuracy: 0.6378 - loss: 0.9642 - val_accuracy: 0.6318 - val_loss: 0.9779 - learning_rate: 1.2500e-04
+Epoch 38/40
+<span class="ansi-bold">359/359</span> <span class="ansi-green-fg">━━━━━━━━━━━━━━━━━━━━</span> <span class="ansi-bold">318s</span> 885ms/step - accuracy: 0.6437 - loss: 0.9561 - val_accuracy: 0.6319 - val_loss: 0.9896 - learning_rate: 1.2500e-04
+Epoch 39/40
+<span class="ansi-bold">359/359</span> <span class="ansi-green-fg">━━━━━━━━━━━━━━━━━━━━</span> <span class="ansi-bold">312s</span> 868ms/step - accuracy: 0.6458 - loss: 0.9548 - val_accuracy: 0.6321 - val_loss: 0.9803 - learning_rate: 1.2500e-04
+Epoch 40/40
+<span class="ansi-bold">359/359</span> <span class="ansi-green-fg">━━━━━━━━━━━━━━━━━━━━</span> <span class="ansi-bold">315s</span> 879ms/step - accuracy: 0.6444 - loss: 0.9478 - val_accuracy: 0.6319 - val_loss: 0.9866 - learning_rate: 1.2500e-04
+<span class="ansi-bold">113/113</span> <span class="ansi-green-fg">━━━━━━━━━━━━━━━━━━━━</span> <span class="ansi-bold">26s</span> 224ms/step - accuracy: 0.6385 - loss: 0.9845
+Test accuracy: 63.85%
+</pre>
+</div>
+</div>
+</div>
+</div>
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell jp-mod-noOutputs" id="cell-id=44ffdfb6-9da4-45ca-a593-4700c62838cf">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
